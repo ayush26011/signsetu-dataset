@@ -1,5 +1,18 @@
+<<<<<<< HEAD
 venv/
 __pycache__/
 *.pyc
 .DS_Store
 dataset/
+=======
+# ignore trained models
+*.pkl
+
+# python cache
+__pycache__/
+*.pyc
+
+# mac junk
+.DS_Store
+
+>>>>>>> 6133098d9a7bae93a82d5088ab7fd798e4528b22

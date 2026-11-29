@@ -36,7 +36,7 @@ class EngineTests(unittest.TestCase):
     def test_state_transitions(self):
         self.assertEqual(self.engine.snapshot()['state'],'IDLE')
         self.assertEqual([self.feed()['state'] for _ in range(5)],
-                         ['OBSERVING','OBSERVING','STABLE','ACCEPTED','COOLDOWN'])
+                         ['OBSERVING','STABLE','ACCEPTED','COOLDOWN','COOLDOWN'])
         self.assertIsNone(self.engine.snapshot()['accepted_label'])
 
     def test_unstable_alternation(self):
@@ -49,7 +49,7 @@ class EngineTests(unittest.TestCase):
     def test_threshold_exact_and_below(self):
         for _ in range(20):self.assertIsNone(self.feed(confidence=.799999)['accepted_label'])
         self.assertEqual([self.feed(confidence=.8)['accepted_label'] for _ in range(4)],
-                         [None,None,None,'hello'])
+                         [None,None,'hello',None])
 
     def test_invalid_probability_or_unknown_label(self):
         for value in (None,True,float('nan'),float('inf'),-1,1.01,'0.99'):
@@ -78,7 +78,7 @@ class EngineTests(unittest.TestCase):
         self.feed();self.feed()
         self.feed(status='INVALID_INPUT')
         self.assertEqual([self.feed()['state'] for _ in range(4)],
-                         ['OBSERVING','OBSERVING','STABLE','ACCEPTED'])
+                         ['OBSERVING','STABLE','ACCEPTED','COOLDOWN'])
 
     def test_errors_are_not_neutral(self):
         self.accept()
@@ -210,7 +210,7 @@ class ApiStabilityTests(unittest.TestCase):
     def test_acceptance_raw_and_sentence_contract(self):
         results=[self.upload().json for _ in range(5)]
         self.assertTrue(all(r['prediction']=='hello' for r in results))
-        self.assertEqual([r['recognition']['accepted_label'] for r in results],[None,None,None,'hello',None])
+        self.assertEqual([r['recognition']['accepted_label'] for r in results],[None,None,'hello',None,None])
         self.assertEqual(self.client.get('/sentence',headers=self.headers).json,{'sentence':'hello'})
         self.assertEqual(self.client.get('/sentence').json,{'sentence':'legacy'})
 

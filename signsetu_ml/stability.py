@@ -14,10 +14,10 @@ from .schema import LEGACY_CLASSES
 @dataclass(frozen=True)
 class StabilityConfig:
     window_size: int = 5
-    min_votes: int = 3
-    min_consecutive: int = 3
-    min_agreement: float = 0.8
-    stable_seconds: float = 0.1
+    min_votes: int = 2
+    min_consecutive: int = 2
+    min_agreement: float = 0.6
+    stable_seconds: float = 0.05
     cooldown_seconds: float = 0.35
     neutral_seconds: float = 0.25
     neutral_frames: int = 2

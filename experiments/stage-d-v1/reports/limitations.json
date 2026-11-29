@@ -1,0 +1,9 @@
+[
+  "Only 94 legacy samples in this run; unknown participant/session identity.",
+  "Geometry-grouped stratified split is exploratory, NOT independent-user evaluation.",
+  "Legacy model training membership is unknown: all legacy scores may include training overlap.",
+  "Known near duplicates stay together, but unknown user/session correlation cannot be excluded.",
+  "Test set is small; per-class precision/recall and significance are unstable.",
+  "No unsupported gestures, no-hand frames, dynamic sequences or webcam tests evaluated.",
+  "Probability estimates are not independently calibrated; 0.80 rejection is diagnostic only."
+]

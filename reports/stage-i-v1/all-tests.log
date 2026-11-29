@@ -1,0 +1,142 @@
+test_duplicates_near_duplicates_and_interval_are_reported (test_collection.CollectionTests) ... ok
+test_exact_order_and_determinism (test_collection.CollectionTests) ... ok
+test_exclusive_session_and_output_protection (test_collection.CollectionTests) ... ok
+test_import_and_help_do_not_open_camera (test_collection.CollectionTests) ... ok
+test_legacy_compatibility_no_reextraction (test_collection.CollectionTests) ... ok
+test_missing_invalid_nonfinite_and_quality (test_collection.CollectionTests) ... ok
+test_multiple_participants_sessions_and_new_labels (test_collection.CollectionTests) ... ok
+test_reference_duplicates_do_not_change_reference (test_collection.CollectionTests) ... ok
+test_report_refuses_existing_artifact (test_collection.CollectionTests) ... ok
+test_required_metadata_and_multiple_hands_rejected (test_collection.CollectionTests) ... ok
+test_roundtrip_shared_training_features_and_metadata (test_collection.CollectionTests) ... ok
+test_append_rejects_bad_batch_without_changing_file (test_dataset.DatasetTests) ... ok
+test_bad_labels_and_features (test_dataset.DatasetTests) ... ok
+test_bad_metadata (test_dataset.DatasetTests) ... ok
+test_canonical_rejects_headerless_input (test_dataset.DatasetTests) ... ok
+test_cli_idempotent_and_no_overwrite (test_dataset.DatasetTests) ... ok
+test_collector_and_trainer_roundtrip (test_dataset.DatasetTests) ... ok
+test_corrupt_rows_quarantined_with_original_text (test_dataset.DatasetTests) ... ok
+test_duplicates_are_reported_not_dropped (test_dataset.DatasetTests) ... ok
+test_header_is_not_silently_swallowed (test_dataset.DatasetTests) ... ok
+test_original_samples_preserved_exactly (test_dataset.DatasetTests) ... ok
+test_reader_rejects_blank_rows_and_duplicate_ids (test_dataset.DatasetTests) ... ok
+test_reproducible_bytes (test_dataset.DatasetTests) ... ok
+test_trainer_validation_only_and_missing_class_guard (test_dataset.DatasetTests) ... ok
+/Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=4.
+  warnings.warn(
+test_encoder_pair_compatibility (test_experiment.ExperimentTests) ... ok
+test_feature_schema_compatibility (test_experiment.ExperimentTests) ... ok
+test_full_experiment_reproduces_frozen_run (test_experiment.ExperimentTests) ... /Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=4.
+  warnings.warn(
+ok
+test_identity_and_near_duplicates_grouped (test_experiment.ExperimentTests) ... ok
+test_loader_rejects_changed_feature_order (test_experiment.ExperimentTests) ... ok
+test_metrics_and_paired_identity (test_experiment.ExperimentTests) ... ok
+test_missing_invalid_data_and_class_loss (test_experiment.ExperimentTests) ... ok
+test_partition_separation_and_group_coverage (test_experiment.ExperimentTests) ... /Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/sklearn/model_selection/_split.py:1023: UserWarning: The least populated class in y has only 2 members, which is less than n_splits=4.
+  warnings.warn(
+ok
+test_production_and_existing_output_protection (test_experiment.ExperimentTests) ... ok
+test_reproducible_training (test_experiment.ExperimentTests) ... ok
+test_save_load_and_integrity (test_experiment.ExperimentTests) ... ok
+test_selection_never_uses_test_features_or_labels (test_experiment.ExperimentTests) ... ok
+test_error_statuses (test_inference.ApiTests) ... ok
+test_invalid_uploads (test_inference.ApiTests) ... ok
+test_legacy_contract (test_inference.ApiTests) ... ok
+test_session_expiry_capacity (test_inference.ApiTests) ... ok
+test_sessions (test_inference.ApiTests) ... ok
+test_import_and_routes_without_camera (test_inference.AppTests) ... /Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/_fontconfig_pattern.py:64: DeprecationWarning: 'oneOf' deprecated - use 'one_of'
+  prop = Group((name + Suppress("=") + comma_separated(value)) | oneOf(_CONSTANTS))
+/Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/_fontconfig_pattern.py:85: DeprecationWarning: 'parseString' deprecated - use 'parse_string'
+  parse = parser.parseString(pattern)
+/Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/_fontconfig_pattern.py:89: DeprecationWarning: 'resetCache' deprecated - use 'reset_cache'
+  parser.resetCache()
+/Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/_mathtext.py:45: DeprecationWarning: 'enablePackrat' deprecated - use 'enable_packrat'
+  ParserElement.enablePackrat()
+In /Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'parseString' deprecated - use 'parse_string'
+In /Users/ayushtiwari/Library/Python/3.9/lib/python/site-packages/matplotlib/mpl-data/stylelib/classic.mplstyle: 'resetCache' deprecated - use 'reset_cache'
+ok
+test_video_success_and_legacy_clear (test_inference.AppTests) ... ok
+test_frame_failure (test_inference.ImageTests) ... ok
+test_invalid_images (test_inference.ImageTests) ... ok
+test_jpeg_png (test_inference.ImageTests) ... ok
+test_mime_and_dimension_limits (test_inference.ImageTests) ... ok
+test_reuse_and_missing_hand (test_inference.ImageTests) ... ok
+test_canonical_features_and_threshold (test_inference.InferenceTests) ... ok
+test_checksum_before_deserialization (test_inference.InferenceTests) ... ok
+test_frozen_stage_d_artifacts (test_inference.InferenceTests) ... ok
+test_inference_failure (test_inference.InferenceTests) ... ok
+test_missing_and_invalid_landmarks (test_inference.InferenceTests) ... ok
+test_missing_model (test_inference.InferenceTests) ... ok
+test_pair_compatibility (test_inference.InferenceTests) ... ok
+test_production_load (test_inference.InferenceTests) ... ok
+test_real_rf_feature_path_matches_legacy (test_inference.InferenceTests) ... ok
+test_cors (test_production.ProductionTests) ... ok
+test_health_real_production_pair (test_production.ProductionTests) ... ok
+test_no_server_camera_endpoint (test_production.ProductionTests) ... ok
+test_origins_fail_closed (test_production.ProductionTests) ... ok
+test_preflight (test_production.ProductionTests) ... ok
+test_session_isolation_cleanup (test_production.ProductionTests) ... ok
+test_session_required (test_production.ProductionTests) ... ok
+test_unexpected_error_redacted (test_production.ProductionTests) ... [2026-11-29 11:20:39,100] ERROR in production_wsgi: Unhandled request failure: ZeroDivisionError
+ok
+test_upload_errors (test_production.ProductionTests) ... ok
+test_acceptance_raw_and_sentence_contract (test_stability.ApiStabilityTests) ... ok
+test_clear_during_prediction_prevents_stale_acceptance (test_stability.ApiStabilityTests) ... ok
+test_delete_during_prediction_never_recreates_session (test_stability.ApiStabilityTests) ... ok
+test_invalid_image_resets_evidence (test_stability.ApiStabilityTests) ... ok
+test_processing_failure_resets_evidence (test_stability.ApiStabilityTests) ... ok
+test_changed_gesture_independent_and_return (test_stability.EngineTests) ... ok
+test_clear_rearms_preserves_event_counter (test_stability.EngineTests) ... ok
+test_config_validation (test_stability.EngineTests) ... ok
+test_configurable_requirements (test_stability.EngineTests) ... ok
+test_errors_are_not_neutral (test_stability.EngineTests) ... ok
+test_gap_does_not_count_as_observed_neutral (test_stability.EngineTests) ... ok
+test_held_gesture_does_not_repeat_after_cooldown (test_stability.EngineTests) ... ok
+test_invalid_frames_break_evidence (test_stability.EngineTests) ... ok
+test_invalid_probability_or_unknown_label (test_stability.EngineTests) ... ok
+test_non_increasing_time_not_counted (test_stability.EngineTests) ... ok
+test_short_dropout_not_neutral (test_stability.EngineTests) ... ok
+test_single_high_confidence_not_sufficient (test_stability.EngineTests) ... ok
+test_stale_gap_clears_evidence_not_duplicate_latch (test_stability.EngineTests) ... ok
+test_state_transitions (test_stability.EngineTests) ... ok
+test_sustained_neutral_rearms_same_sign (test_stability.EngineTests) ... ok
+test_threshold_exact_and_below (test_stability.EngineTests) ... ok
+test_time_cooldown_for_different_sign (test_stability.EngineTests) ... ok
+test_unstable_alternation (test_stability.EngineTests) ... ok
+test_clear_isolated_and_cancels_inflight (test_stability.SessionTests) ... ok
+test_concurrent_tickets_unique (test_stability.SessionTests) ... ok
+test_deleted_and_expired_sessions_remove_state (test_stability.SessionTests) ... ok
+test_late_response_and_replay_ignored (test_stability.SessionTests) ... ok
+test_returned_state_is_not_mutable_store (test_stability.SessionTests) ... ok
+test_session_isolation_and_multiword_sentence (test_stability.SessionTests) ... ok
+test_skipped_inflight_frame_breaks_continuity (test_stability.SessionTests) ... ok
+test_checksum_tampering (test_team.TeamTests) ... ok
+test_cli_collect_delegates_without_camera (test_team.TeamTests) ... Stage I error: Label not enabled in registry
+ok
+test_cli_workflow (test_team.TeamTests) ... ok
+test_corrupt_contribution_ledger (test_team.TeamTests) ... ok
+test_exact_near_duplicates_accounted (test_team.TeamTests) ... ok
+test_export_roundtrip_no_overwrite (test_team.TeamTests) ... ok
+test_insufficient_participants (test_team.TeamTests) ... ok
+test_invalid_and_excluded_labels (test_team.TeamTests) ... ok
+test_label_registry_change_requires_review (test_team.TeamTests) ... ok
+test_merge_reproducible (test_team.TeamTests) ... ok
+test_missing_enabled_class_prevents_training (test_team.TeamTests) ... ok
+test_missing_manifest_accounted (test_team.TeamTests) ... ok
+test_missing_metadata (test_team.TeamTests) ... ok
+test_multiple_sessions_and_participants (test_team.TeamTests) ... ok
+test_near_duplicates_across_people_block_split_leakage (test_team.TeamTests) ... ok
+test_new_label_configuration (test_team.TeamTests) ... ok
+test_nonfinite_and_double_normalization (test_team.TeamTests) ... ok
+test_package_identity_mismatch (test_team.TeamTests) ... ok
+test_participant_split_reproducible (test_team.TeamTests) ... ok
+test_paths_and_session_selection (test_team.TeamTests) ... ok
+test_registries_cannot_silently_mix (test_team.TeamTests) ... ok
+test_schema_and_corrupt_rows (test_team.TeamTests) ... ok
+test_training_bundle_reproducibility_and_protection (test_team.TeamTests) ... ok
+
+----------------------------------------------------------------------
+Ran 119 tests in 9.138s
+
+OK

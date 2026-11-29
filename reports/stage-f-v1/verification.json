@@ -1,0 +1,140 @@
+{
+  "affected_endpoints": [
+    "POST /predict with explicit session",
+    "GET /sentence with explicit session",
+    "GET /sessions/current",
+    "GET or POST /clear with explicit session"
+  ],
+  "backup_manifest": "/Users/ayushtiwari/signsetu-stage-f-backups/20261128T185704Z/manifest.json",
+  "backup_manifest_sha256": "8394f654bdbf1bf96247ee06b4e6f717d40fd9ff5308b82a58652b163a02e81d",
+  "backup_verified": true,
+  "configuration": {
+    "confidence_threshold": 0.8,
+    "cooldown_seconds": 0.35,
+    "history_seconds": 0.75,
+    "max_gap_seconds": 0.75,
+    "min_agreement": 0.8,
+    "min_consecutive": 3,
+    "min_votes": 3,
+    "neutral_frames": 2,
+    "neutral_seconds": 0.25,
+    "stable_seconds": 0.1,
+    "window_size": 5
+  },
+  "created_files": [
+    "signsetu_ml/stability.py",
+    "tests/test_stability.py",
+    "verify_stage_f.py",
+    "reports/stage-f-v1/STAGE_F_REPORT.md",
+    "reports/stage-f-v1/tests.txt",
+    "reports/stage-f-v1/verification.json"
+  ],
+  "date_local": "2026-11-29 Asia/Kolkata",
+  "deployed": false,
+  "frontend_changed": false,
+  "limitations": [
+    "Defaults are engineering heuristics, not tuned on verified temporal data.",
+    "Smoothing does not improve underlying model accuracy or recognize dynamic gestures.",
+    "Explicit sessions use the new engine; unchanged legacy MJPEG/global buffer remains outside this path.",
+    "Process-local sessions require shared storage or sticky routing for multiworker deployments.",
+    "Server request-arrival order and monotonic processing times are used; capture timestamps are not available.",
+    "Client must send one in-flight frame and consume accepted_label events, not raw labels, in Stage G."
+  ],
+  "live_integration": "Requires a later controlled restart of the appropriate backend; not performed.",
+  "model_promoted": false,
+  "modified_existing_files": {
+    "signsetu_ml/api.py": {
+      "after": "5ad3753be0dc1617fd6a0582da9abd0109799f58778f3ae2e4f0cfc2896b6544",
+      "before": "a45665bd9a415661679104876953ed63fea716dbc874a2380846ea69f3110a75"
+    },
+    "signsetu_ml/sessions.py": {
+      "after": "07f5bc28af5f278f87c296da028913185c1a695a23d6b48af8131cb85f7f2702",
+      "before": "7be646f2c42184385640db204942e378d379092e08a0811577f4438188dc7d44"
+    }
+  },
+  "production_artifacts": {
+    "label_encoder.pkl": {
+      "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "unchanged": true
+    },
+    "sign_data.csv": {
+      "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "unchanged": true
+    },
+    "sign_model.pkl": {
+      "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "unchanged": true
+    }
+  },
+  "report_sha256": "c1c47d60d18d1991794aafd392973d41c4f7cd49efa5039005254b8d0f0b0098",
+  "repositories": [
+    {
+      "git_status_after": "",
+      "git_status_before": "",
+      "original_files_hash_verified": 87,
+      "preexisting_files_changed": [],
+      "root": "/Users/ayushtiwari/signsetufrontend/signsetu-final"
+    },
+    {
+      "git_status_after": " M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? COLLECTION_STAGE_C.md\n?? DATASET_SCHEMA.md\n?? data/clean/\n?? experiments/\n?? report_stage_d.py\n?? reports/\n?? run_stage_d.py\n?? signsetu_ml/\n?? tests/\n?? validate_collection.py\n?? validate_dataset.py\n?? verify_stage_e.py\n?? verify_stage_f.py\n",
+      "git_status_before": " M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? COLLECTION_STAGE_C.md\n?? DATASET_SCHEMA.md\n?? data/clean/\n?? experiments/\n?? report_stage_d.py\n?? reports/\n?? run_stage_d.py\n?? signsetu_ml/\n?? tests/\n?? validate_collection.py\n?? validate_dataset.py\n?? verify_stage_e.py\n",
+      "original_files_hash_verified": 85,
+      "preexisting_files_changed": [
+        "signsetu_ml/api.py",
+        "signsetu_ml/sessions.py"
+      ],
+      "root": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset"
+    },
+    {
+      "git_status_after": " M README.md\n M app.py\n?? .agent/\n",
+      "git_status_before": " M README.md\n M app.py\n?? .agent/\n",
+      "original_files_hash_verified": 35,
+      "preexisting_files_changed": [],
+      "root": "/Users/ayushtiwari/signsetudataset/signsetu-dataset-final"
+    }
+  ],
+  "scope": "session upload recognition stability only",
+  "server_ports": "COMMAND   PID        USER   FD   TYPE             DEVICE SIZE/OFF NODE NAME\nPython  25295 ayushtiwari    8u  IPv4 0x7821f29b3c091012      0t0  TCP *:5002 (LISTEN)\nnode    27581 ayushtiwari   28u  IPv6 0xcab873f1df901e89      0t0  TCP [::1]:5175 (LISTEN)\n",
+  "server_processes": "  PID STARTED                      COMMAND\n25295 Sat Nov 28 22:42:04 2026     /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python app.py\n27581 Sat Nov 28 22:46:22 2026     node /Users/ayushtiwari/signsetufrontend/signsetu-final/node_modules/.bin/vite\n",
+  "server_restarted": false,
+  "software_benchmark": {
+    "accepted_events": 1,
+    "input": "synthetic held hello at simulated 10 Hz; no training or camera",
+    "mean_update_ms": 0.013832162499999967,
+    "not_measured": [
+      "live recognition latency",
+      "camera FPS",
+      "model accuracy",
+      "dynamic gestures"
+    ],
+    "updates": 10000
+  },
+  "source_hashes": {
+    "signsetu_ml/api.py": "5ad3753be0dc1617fd6a0582da9abd0109799f58778f3ae2e4f0cfc2896b6544",
+    "signsetu_ml/sessions.py": "07f5bc28af5f278f87c296da028913185c1a695a23d6b48af8131cb85f7f2702",
+    "signsetu_ml/stability.py": "522264fe5874727e5789c0a93959beb5ae3b0ed3655e7972ae90bbe1f9c7f7a0",
+    "tests/test_stability.py": "98642bbe1f70da5991e3c8d2c336a75d69bb9652a1c2ce8afd2888dd668466e2",
+    "verify_stage_f.py": "384e353264fdb1610b858727dec029886b1900a6cc0791ca56c5825a8796cee4"
+  },
+  "stage": "F",
+  "tests": {
+    "duration_seconds": 7.981797333000001,
+    "errors": 0,
+    "executed": 75,
+    "failures": 0,
+    "log": "tests.txt",
+    "stage_b": 13,
+    "stage_c": 11,
+    "stage_d": "12 training-dependent tests not executed; frozen artifact hashes verified by existing Stage E regression",
+    "stage_e": 21,
+    "stage_f": 30
+  },
+  "threshold_changed": false,
+  "trained": false,
+  "unchanged_legacy_path": "No-header prediction/sentence/clear and legacy /video retain earlier behavior.",
+  "verified_original_file_count": 207,
+  "webcam_data_collected": false
+}

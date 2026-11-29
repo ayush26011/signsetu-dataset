@@ -1,0 +1,29 @@
+test_checksum_tampering (test_team.TeamTests) ... ok
+test_cli_collect_delegates_without_camera (test_team.TeamTests) ... Stage I error: Label not enabled in registry
+ok
+test_cli_workflow (test_team.TeamTests) ... ok
+test_corrupt_contribution_ledger (test_team.TeamTests) ... ok
+test_exact_near_duplicates_accounted (test_team.TeamTests) ... ok
+test_export_roundtrip_no_overwrite (test_team.TeamTests) ... ok
+test_insufficient_participants (test_team.TeamTests) ... ok
+test_invalid_and_excluded_labels (test_team.TeamTests) ... ok
+test_label_registry_change_requires_review (test_team.TeamTests) ... ok
+test_merge_reproducible (test_team.TeamTests) ... ok
+test_missing_enabled_class_prevents_training (test_team.TeamTests) ... ok
+test_missing_manifest_accounted (test_team.TeamTests) ... ok
+test_missing_metadata (test_team.TeamTests) ... ok
+test_multiple_sessions_and_participants (test_team.TeamTests) ... ok
+test_near_duplicates_across_people_block_split_leakage (test_team.TeamTests) ... ok
+test_new_label_configuration (test_team.TeamTests) ... ok
+test_nonfinite_and_double_normalization (test_team.TeamTests) ... ok
+test_package_identity_mismatch (test_team.TeamTests) ... ok
+test_participant_split_reproducible (test_team.TeamTests) ... ok
+test_paths_and_session_selection (test_team.TeamTests) ... ok
+test_registries_cannot_silently_mix (test_team.TeamTests) ... ok
+test_schema_and_corrupt_rows (test_team.TeamTests) ... ok
+test_training_bundle_reproducibility_and_protection (test_team.TeamTests) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 3.296s
+
+OK

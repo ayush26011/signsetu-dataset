@@ -1,0 +1,1575 @@
+{
+  "class_counts": {
+    "fuck off": 7,
+    "hello": 32,
+    "help": 13,
+    "namaste": 19,
+    "ok": 6,
+    "thankyou": 17
+  },
+  "class_targets": {
+    "fuck off": {
+      "below_target": true,
+      "count": 7
+    },
+    "hello": {
+      "below_target": true,
+      "count": 32
+    },
+    "help": {
+      "below_target": true,
+      "count": 13
+    },
+    "namaste": {
+      "below_target": true,
+      "count": 19
+    },
+    "ok": {
+      "below_target": true,
+      "count": 6
+    },
+    "thankyou": {
+      "below_target": true,
+      "count": 17
+    }
+  },
+  "duplicate_sample_ids": [],
+  "known_participants": 0,
+  "known_sessions": 0,
+  "limitations": "Single-frame geometry only; no signing correctness, blur/lighting assurance or dynamic recognition. Targets are not completed collection.",
+  "max_min_present_class_ratio": 5.333333333333333,
+  "near_duplicate_rms_threshold": 0.008,
+  "samples": 94,
+  "samples_removed": 0,
+  "source_hashes": [
+    "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e"
+  ],
+  "suspicious_samples": [
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:1"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:2"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:3"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:4"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:5"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:6"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:7"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:9"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:10"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:11"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:12"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:13"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:14"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:15"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        },
+        {
+          "cross_label": false,
+          "kind": "near_duplicate",
+          "label": "ok",
+          "rms": 0.002968769928578672,
+          "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:15"
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:16"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        },
+        {
+          "cross_label": false,
+          "kind": "near_duplicate",
+          "label": "ok",
+          "rms": 0.0015404783991013464,
+          "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:16"
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:17"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "ok",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:18"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:19"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:20"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:21"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:22"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:23"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:24"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:25"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:26"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:27"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:28"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:29"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:30"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:31"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:32"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:33"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:34"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:35"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:36"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:37"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:38"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:39"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:40"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:41"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:42"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "hello",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:43"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:44"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:45"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:46"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:47"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:48"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:49"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:50"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:51"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:52"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:53"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:54"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        },
+        {
+          "cross_label": false,
+          "kind": "near_duplicate",
+          "label": "namaste",
+          "rms": 0.006991520408160853,
+          "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:51"
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:55"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:56"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:57"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "namaste",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:58"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:59"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:60"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:61"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:62"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:63"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:64"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:65"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:66"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:67"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:68"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:69"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:70"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "help",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:71"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:72"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:73"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:74"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:75"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:76"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:77"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:78"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:79"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:80"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:81"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:82"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:83"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:84"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:85"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "fuck off",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:86"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:87"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:88"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:89"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:90"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:91"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:92"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:93"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:94"
+    },
+    {
+      "issues": [
+        {
+          "legacy": true,
+          "missing_metadata": [
+            "participant_id",
+            "session_id",
+            "collected_at",
+            "handedness",
+            "camera_id"
+          ]
+        }
+      ],
+      "label": "thankyou",
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:95"
+    }
+  ],
+  "target_per_class": 50
+}

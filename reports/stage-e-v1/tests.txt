@@ -1,0 +1,50 @@
+test_append_rejects_bad_batch_without_changing_file (test_dataset.DatasetTests) ... ok
+test_bad_labels_and_features (test_dataset.DatasetTests) ... ok
+test_bad_metadata (test_dataset.DatasetTests) ... ok
+test_canonical_rejects_headerless_input (test_dataset.DatasetTests) ... ok
+test_cli_idempotent_and_no_overwrite (test_dataset.DatasetTests) ... ok
+test_collector_and_trainer_roundtrip (test_dataset.DatasetTests) ... ok
+test_corrupt_rows_quarantined_with_original_text (test_dataset.DatasetTests) ... ok
+test_duplicates_are_reported_not_dropped (test_dataset.DatasetTests) ... ok
+test_header_is_not_silently_swallowed (test_dataset.DatasetTests) ... ok
+test_original_samples_preserved_exactly (test_dataset.DatasetTests) ... ok
+test_reader_rejects_blank_rows_and_duplicate_ids (test_dataset.DatasetTests) ... ok
+test_reproducible_bytes (test_dataset.DatasetTests) ... ok
+test_trainer_validation_only_and_missing_class_guard (test_dataset.DatasetTests) ... ok
+test_duplicates_near_duplicates_and_interval_are_reported (test_collection.CollectionTests) ... ok
+test_exact_order_and_determinism (test_collection.CollectionTests) ... ok
+test_exclusive_session_and_output_protection (test_collection.CollectionTests) ... ok
+test_import_and_help_do_not_open_camera (test_collection.CollectionTests) ... ok
+test_legacy_compatibility_no_reextraction (test_collection.CollectionTests) ... ok
+test_missing_invalid_nonfinite_and_quality (test_collection.CollectionTests) ... ok
+test_multiple_participants_sessions_and_new_labels (test_collection.CollectionTests) ... ok
+test_reference_duplicates_do_not_change_reference (test_collection.CollectionTests) ... ok
+test_report_refuses_existing_artifact (test_collection.CollectionTests) ... ok
+test_required_metadata_and_multiple_hands_rejected (test_collection.CollectionTests) ... ok
+test_roundtrip_shared_training_features_and_metadata (test_collection.CollectionTests) ... ok
+test_error_statuses (test_inference.ApiTests) ... ok
+test_invalid_uploads (test_inference.ApiTests) ... ok
+test_legacy_contract (test_inference.ApiTests) ... ok
+test_session_expiry_capacity (test_inference.ApiTests) ... ok
+test_sessions (test_inference.ApiTests) ... ok
+test_import_and_routes_without_camera (test_inference.AppTests) ... ok
+test_video_success_and_legacy_clear (test_inference.AppTests) ... ok
+test_frame_failure (test_inference.ImageTests) ... ok
+test_invalid_images (test_inference.ImageTests) ... ok
+test_jpeg_png (test_inference.ImageTests) ... ok
+test_mime_and_dimension_limits (test_inference.ImageTests) ... ok
+test_reuse_and_missing_hand (test_inference.ImageTests) ... ok
+test_canonical_features_and_threshold (test_inference.InferenceTests) ... ok
+test_checksum_before_deserialization (test_inference.InferenceTests) ... ok
+test_frozen_stage_d_artifacts (test_inference.InferenceTests) ... ok
+test_inference_failure (test_inference.InferenceTests) ... ok
+test_missing_and_invalid_landmarks (test_inference.InferenceTests) ... ok
+test_missing_model (test_inference.InferenceTests) ... ok
+test_pair_compatibility (test_inference.InferenceTests) ... ok
+test_production_load (test_inference.InferenceTests) ... ok
+test_real_rf_feature_path_matches_legacy (test_inference.InferenceTests) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 16.273s
+
+OK

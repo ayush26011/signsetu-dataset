@@ -1,0 +1,15 @@
+{
+  "baseline_only_correct": 2,
+  "bootstrap_replicates": 5000,
+  "bootstrap_seed": 42,
+  "candidate_minus_baseline_accuracy": -0.047619047619047616,
+  "candidate_only_correct": 1,
+  "conclusion": "INCONCLUSIVE",
+  "descriptive_exact_mcnemar_p": 1.0,
+  "descriptive_paired_bootstrap_95_interval": [
+    -0.23809523809523808,
+    0.09523809523809523
+  ],
+  "promotion_justified": false,
+  "reason": "Legacy training overlap unknown; small correlated test set, no independent users or unknown gestures. Bootstrap independence assumptions may not hold."
+}

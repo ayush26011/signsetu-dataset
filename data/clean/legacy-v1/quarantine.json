@@ -1,0 +1,32 @@
+[
+  {
+    "raw_sha256": "4f9151e43bb1edad6ff8a4115df39b31136a347d834be98dbdbf280f80dd2d99",
+    "raw_text": "<<<<<<< HEAD\n",
+    "reasons": [
+      "unresolved Git conflict marker",
+      "expected 43 CSV fields (42 features + label), found 1"
+    ],
+    "source_row": 8,
+    "status": "quarantined"
+  },
+  {
+    "raw_sha256": "6da98eb9a525baa531eabc05f2e363ac50dc25fef4a0770e04853a282724ea2b",
+    "raw_text": "=======\n",
+    "reasons": [
+      "unresolved Git conflict marker",
+      "expected 43 CSV fields (42 features + label), found 1"
+    ],
+    "source_row": 96,
+    "status": "quarantined"
+  },
+  {
+    "raw_sha256": "61c573d14456d99dc0850ed244fd1daf54b6cdef0b591fe553b492bbb9a21ae1",
+    "raw_text": ">>>>>>> 6133098d9a7bae93a82d5088ab7fd798e4528b22\n",
+    "reasons": [
+      "unresolved Git conflict marker",
+      "expected 43 CSV fields (42 features + label), found 1"
+    ],
+    "source_row": 97,
+    "status": "quarantined"
+  }
+]

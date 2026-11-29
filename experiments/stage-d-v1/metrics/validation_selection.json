@@ -1,0 +1,2261 @@
+{
+  "results": {
+    "extra_200": {
+      "accepted_accuracy_at_080": 1.0,
+      "accuracy": 0.7777777777777778,
+      "confidence_quantiles": [
+        0.285,
+        0.5874999999999999,
+        0.6475,
+        0.8725,
+        0.995
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.8396825396825397,
+      "macro_precision": 0.8444444444444446,
+      "macro_recall": 0.8416666666666667,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.5714285714285714,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 1,
+        "hello": 5,
+        "help": 3,
+        "namaste": 5,
+        "ok": 1,
+        "thankyou": 3
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.58,
+          "prediction": "hello",
+          "probabilities": [
+            0.075,
+            0.58,
+            0.135,
+            0.195,
+            0.0,
+            0.015
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.655,
+          "prediction": "ok",
+          "probabilities": [
+            0.005,
+            0.06,
+            0.125,
+            0.055,
+            0.655,
+            0.1
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.285,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.135,
+            0.235,
+            0.165,
+            0.18,
+            0.0,
+            0.285
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.88,
+          "prediction": "hello",
+          "probabilities": [
+            0.025,
+            0.88,
+            0.05,
+            0.01,
+            0.0,
+            0.035
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.75,
+          "prediction": "hello",
+          "probabilities": [
+            0.03,
+            0.75,
+            0.1,
+            0.11,
+            0.0,
+            0.01
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.995,
+          "prediction": "hello",
+          "probabilities": [
+            0.0,
+            0.995,
+            0.0,
+            0.005,
+            0.0,
+            0.0
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.93,
+          "prediction": "hello",
+          "probabilities": [
+            0.005,
+            0.93,
+            0.03,
+            0.02,
+            0.0,
+            0.015
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.825,
+          "prediction": "namaste",
+          "probabilities": [
+            0.1,
+            0.015,
+            0.025,
+            0.825,
+            0.01,
+            0.025
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.945,
+          "prediction": "namaste",
+          "probabilities": [
+            0.03,
+            0.01,
+            0.005,
+            0.945,
+            0.0,
+            0.01
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.875,
+          "prediction": "namaste",
+          "probabilities": [
+            0.005,
+            0.095,
+            0.01,
+            0.875,
+            0.0,
+            0.015
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.865,
+          "prediction": "help",
+          "probabilities": [
+            0.025,
+            0.09,
+            0.865,
+            0.005,
+            0.005,
+            0.01
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.535,
+          "prediction": "help",
+          "probabilities": [
+            0.07,
+            0.13,
+            0.535,
+            0.19,
+            0.02,
+            0.055
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.635,
+          "prediction": "help",
+          "probabilities": [
+            0.06,
+            0.17,
+            0.635,
+            0.075,
+            0.0,
+            0.06
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.61,
+          "prediction": "namaste",
+          "probabilities": [
+            0.135,
+            0.19,
+            0.015,
+            0.61,
+            0.0,
+            0.05
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.62,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.01,
+            0.05,
+            0.025,
+            0.28,
+            0.015,
+            0.62
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.425,
+          "prediction": "fuck off",
+          "probabilities": [
+            0.425,
+            0.07,
+            0.18,
+            0.23,
+            0.0,
+            0.095
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.38,
+          "prediction": "namaste",
+          "probabilities": [
+            0.135,
+            0.075,
+            0.045,
+            0.38,
+            0.005,
+            0.36
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.64,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.18,
+            0.08,
+            0.045,
+            0.055,
+            0.0,
+            0.64
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 0,
+      "rejection_rate_at_080": 0.6111111111111112
+    },
+    "extra_200_leaf2_balanced": {
+      "accepted_accuracy_at_080": 1.0,
+      "accuracy": 0.7777777777777778,
+      "confidence_quantiles": [
+        0.2367633349638623,
+        0.5784604058757178,
+        0.6263608128563273,
+        0.7997024723853012,
+        0.916639302357901
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.8444444444444446,
+      "macro_precision": 0.8833333333333333,
+      "macro_recall": 0.8416666666666667,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6,
+          "precision": 0.5,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.6666666666666666,
+          "precision": 1.0,
+          "recall": 0.5,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 1,
+        "hello": 5,
+        "help": 3,
+        "namaste": 6,
+        "ok": 1,
+        "thankyou": 2
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.5228335311793237,
+          "prediction": "hello",
+          "probabilities": [
+            0.08605109036580781,
+            0.5228335311793237,
+            0.1925163099847818,
+            0.1856749307210004,
+            0.0,
+            0.012924137749085818
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.7167487243699263,
+          "prediction": "ok",
+          "probabilities": [
+            0.010226190476190477,
+            0.04067393575024857,
+            0.1280093086569183,
+            0.03062546303024427,
+            0.7167487243699263,
+            0.07371637771647073
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.2367633349638623,
+          "prediction": "namaste",
+          "probabilities": [
+            0.15259728661952596,
+            0.20574954598348302,
+            0.18072419269845505,
+            0.2367633349638623,
+            0.0,
+            0.22416563973467382
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.7998155520126475,
+          "prediction": "hello",
+          "probabilities": [
+            0.009166666666666667,
+            0.7998155520126475,
+            0.11587548650348482,
+            0.02626364658371381,
+            0.0,
+            0.04887864823348695
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.6201562513043067,
+          "prediction": "hello",
+          "probabilities": [
+            0.07305745341614907,
+            0.6201562513043067,
+            0.11135962646258372,
+            0.1552024266807185,
+            0.013725115464245898,
+            0.026499126671996005
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.916639302357901,
+          "prediction": "hello",
+          "probabilities": [
+            0.0061628643852978445,
+            0.916639302357901,
+            0.029005841623711764,
+            0.03615791397118889,
+            0.008545454545454545,
+            0.0034886231164457495
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.8350452055827802,
+          "prediction": "hello",
+          "probabilities": [
+            0.0188953488372093,
+            0.8350452055827802,
+            0.0629309608246421,
+            0.06286927546138074,
+            0.0,
+            0.02025920929398744
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.6887756405227015,
+          "prediction": "namaste",
+          "probabilities": [
+            0.13498983862986064,
+            0.0446600645837027,
+            0.0516781084723332,
+            0.6887756405227015,
+            0.004285714285714286,
+            0.07561063350568763
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.7993632335032623,
+          "prediction": "namaste",
+          "probabilities": [
+            0.06374658269849377,
+            0.047198999975275394,
+            0.029767821126274692,
+            0.7993632335032623,
+            0.0,
+            0.05992336269669368
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.8515805422537399,
+          "prediction": "namaste",
+          "probabilities": [
+            0.021702380952380952,
+            0.07216478205702344,
+            0.020111685048164175,
+            0.8515805422537399,
+            0.022747252747252745,
+            0.011693356941438781
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.8149457898620842,
+          "prediction": "help",
+          "probabilities": [
+            0.015233860342555994,
+            0.045030191151242856,
+            0.8149457898620842,
+            0.012847852146441059,
+            0.1056586108455022,
+            0.006283695652173914
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6325571583176927,
+          "prediction": "help",
+          "probabilities": [
+            0.07005474778844345,
+            0.06039417015286636,
+            0.6325571583176927,
+            0.08761421947794769,
+            0.08795684039373172,
+            0.06142286386931868
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6057689481595748,
+          "prediction": "help",
+          "probabilities": [
+            0.08810739225937046,
+            0.08832344743050262,
+            0.6057689481595748,
+            0.0444940863506596,
+            0.10402982296671431,
+            0.06927630283317891
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6175902989779393,
+          "prediction": "namaste",
+          "probabilities": [
+            0.062218902872153634,
+            0.12932607870896307,
+            0.04064963039416687,
+            0.6175902989779393,
+            0.1135987418378723,
+            0.03661634720890481
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.5693575584477655,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.06279428937860422,
+            0.05633291164576436,
+            0.07620779906597289,
+            0.16807958840879705,
+            0.06722785305309578,
+            0.5693575584477655
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.459407013692907,
+          "prediction": "fuck off",
+          "probabilities": [
+            0.459407013692907,
+            0.060966381130569375,
+            0.2182798204456219,
+            0.1356290888237677,
+            0.00787878787878788,
+            0.1178389080283461
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.3769650868407766,
+          "prediction": "namaste",
+          "probabilities": [
+            0.13439995968943333,
+            0.08629786174104323,
+            0.03800711657337044,
+            0.3769650868407766,
+            0.02808333333333333,
+            0.3362466418220428
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.6201644673949619,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.15737373453862746,
+            0.08526874492176961,
+            0.034063471161258484,
+            0.10312958198338248,
+            0.0,
+            0.6201644673949619
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 0,
+      "rejection_rate_at_080": 0.7777777777777778
+    },
+    "rf_100": {
+      "accepted_accuracy_at_080": 1.0,
+      "accuracy": 0.7222222222222222,
+      "confidence_quantiles": [
+        0.31,
+        0.5275000000000001,
+        0.6950000000000001,
+        0.875,
+        0.93
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.6472222222222223,
+      "macro_precision": 0.6666666666666666,
+      "macro_recall": 0.6749999999999999,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 0.75,
+          "precision": 0.6,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.6666666666666666,
+          "precision": 1.0,
+          "recall": 0.5,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 0,
+        "hello": 5,
+        "help": 5,
+        "namaste": 5,
+        "ok": 1,
+        "thankyou": 2
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.71,
+          "prediction": "hello",
+          "probabilities": [
+            0.02,
+            0.71,
+            0.16,
+            0.09,
+            0.0,
+            0.02
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.4,
+          "prediction": "ok",
+          "probabilities": [
+            0.04,
+            0.03,
+            0.09,
+            0.16,
+            0.4,
+            0.28
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.31,
+          "prediction": "help",
+          "probabilities": [
+            0.15,
+            0.13,
+            0.31,
+            0.13,
+            0.0,
+            0.28
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.91,
+          "prediction": "hello",
+          "probabilities": [
+            0.02,
+            0.91,
+            0.03,
+            0.01,
+            0.0,
+            0.03
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.55,
+          "prediction": "hello",
+          "probabilities": [
+            0.04,
+            0.55,
+            0.18,
+            0.19,
+            0.0,
+            0.04
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.9,
+          "prediction": "hello",
+          "probabilities": [
+            0.01,
+            0.9,
+            0.05,
+            0.03,
+            0.0,
+            0.01
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.86,
+          "prediction": "hello",
+          "probabilities": [
+            0.0,
+            0.86,
+            0.05,
+            0.08,
+            0.0,
+            0.01
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.89,
+          "prediction": "namaste",
+          "probabilities": [
+            0.06,
+            0.02,
+            0.03,
+            0.89,
+            0.0,
+            0.0
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.93,
+          "prediction": "namaste",
+          "probabilities": [
+            0.04,
+            0.0,
+            0.02,
+            0.93,
+            0.0,
+            0.01
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.86,
+          "prediction": "namaste",
+          "probabilities": [
+            0.04,
+            0.07,
+            0.01,
+            0.86,
+            0.0,
+            0.02
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.88,
+          "prediction": "help",
+          "probabilities": [
+            0.02,
+            0.08,
+            0.88,
+            0.01,
+            0.0,
+            0.01
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.66,
+          "prediction": "help",
+          "probabilities": [
+            0.06,
+            0.09,
+            0.66,
+            0.13,
+            0.01,
+            0.05
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.71,
+          "prediction": "help",
+          "probabilities": [
+            0.04,
+            0.17,
+            0.71,
+            0.04,
+            0.0,
+            0.04
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.68,
+          "prediction": "namaste",
+          "probabilities": [
+            0.16,
+            0.12,
+            0.0,
+            0.68,
+            0.0,
+            0.04
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.59,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.01,
+            0.04,
+            0.06,
+            0.28,
+            0.02,
+            0.59
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.35,
+          "prediction": "help",
+          "probabilities": [
+            0.3,
+            0.07,
+            0.35,
+            0.24,
+            0.0,
+            0.04
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.42,
+          "prediction": "namaste",
+          "probabilities": [
+            0.13,
+            0.08,
+            0.06,
+            0.42,
+            0.01,
+            0.3
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.52,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.12,
+            0.09,
+            0.07,
+            0.2,
+            0.0,
+            0.52
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 0,
+      "rejection_rate_at_080": 0.6111111111111112
+    },
+    "rf_300_balanced": {
+      "accepted_accuracy_at_080": 1.0,
+      "accuracy": 0.7777777777777778,
+      "confidence_quantiles": [
+        0.32666666666666666,
+        0.5525,
+        0.7050000000000001,
+        0.8558333333333333,
+        0.9333333333333333
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.8396825396825397,
+      "macro_precision": 0.8444444444444446,
+      "macro_recall": 0.8416666666666667,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.5714285714285714,
+          "precision": 0.6666666666666666,
+          "recall": 0.5,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 1,
+        "hello": 5,
+        "help": 3,
+        "namaste": 5,
+        "ok": 1,
+        "thankyou": 3
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.7266666666666667,
+          "prediction": "hello",
+          "probabilities": [
+            0.03,
+            0.7266666666666667,
+            0.15,
+            0.06666666666666667,
+            0.0,
+            0.02666666666666667
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.56,
+          "prediction": "ok",
+          "probabilities": [
+            0.043333333333333335,
+            0.03333333333333333,
+            0.13,
+            0.06333333333333334,
+            0.56,
+            0.17
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.32666666666666666,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.15,
+            0.19666666666666666,
+            0.11666666666666667,
+            0.21,
+            0.0,
+            0.32666666666666666
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.8866666666666667,
+          "prediction": "hello",
+          "probabilities": [
+            0.006666666666666667,
+            0.8866666666666667,
+            0.06,
+            0.013333333333333334,
+            0.0,
+            0.03333333333333333
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.55,
+          "prediction": "hello",
+          "probabilities": [
+            0.03666666666666667,
+            0.55,
+            0.11,
+            0.28,
+            0.0,
+            0.023333333333333334
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.91,
+          "prediction": "hello",
+          "probabilities": [
+            0.0033333333333333335,
+            0.91,
+            0.04666666666666667,
+            0.03333333333333333,
+            0.006666666666666667,
+            0.0
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.86,
+          "prediction": "hello",
+          "probabilities": [
+            0.0033333333333333335,
+            0.86,
+            0.04,
+            0.08,
+            0.0,
+            0.016666666666666666
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.7833333333333333,
+          "prediction": "namaste",
+          "probabilities": [
+            0.1,
+            0.02,
+            0.02,
+            0.7833333333333333,
+            0.0,
+            0.07666666666666666
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.9333333333333333,
+          "prediction": "namaste",
+          "probabilities": [
+            0.02666666666666667,
+            0.02,
+            0.016666666666666666,
+            0.9333333333333333,
+            0.0,
+            0.0033333333333333335
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.8433333333333334,
+          "prediction": "namaste",
+          "probabilities": [
+            0.01,
+            0.13,
+            0.006666666666666667,
+            0.8433333333333334,
+            0.0,
+            0.01
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.8666666666666667,
+          "prediction": "help",
+          "probabilities": [
+            0.01,
+            0.08666666666666667,
+            0.8666666666666667,
+            0.023333333333333334,
+            0.0,
+            0.013333333333333334
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.7133333333333334,
+          "prediction": "help",
+          "probabilities": [
+            0.03333333333333333,
+            0.10666666666666667,
+            0.7133333333333334,
+            0.11,
+            0.0,
+            0.03666666666666667
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6966666666666667,
+          "prediction": "help",
+          "probabilities": [
+            0.043333333333333335,
+            0.17333333333333334,
+            0.6966666666666667,
+            0.05,
+            0.0,
+            0.03666666666666667
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.64,
+          "prediction": "namaste",
+          "probabilities": [
+            0.07,
+            0.15333333333333332,
+            0.016666666666666666,
+            0.64,
+            0.07666666666666666,
+            0.043333333333333335
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.5733333333333334,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.03,
+            0.12666666666666668,
+            0.06333333333333334,
+            0.20666666666666667,
+            0.0,
+            0.5733333333333334
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.4266666666666667,
+          "prediction": "fuck off",
+          "probabilities": [
+            0.4266666666666667,
+            0.06666666666666667,
+            0.20333333333333334,
+            0.21666666666666667,
+            0.0,
+            0.08666666666666667
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.39,
+          "prediction": "namaste",
+          "probabilities": [
+            0.12666666666666668,
+            0.11333333333333333,
+            0.03333333333333333,
+            0.39,
+            0.02666666666666667,
+            0.31
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.55,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.11,
+            0.08333333333333333,
+            0.05,
+            0.20666666666666667,
+            0.0,
+            0.55
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 0,
+      "rejection_rate_at_080": 0.6666666666666666
+    },
+    "svm_rbf_c1": {
+      "accepted_accuracy_at_080": null,
+      "accuracy": 0.6666666666666666,
+      "confidence_quantiles": [
+        0.27207283921829917,
+        0.4947739944700413,
+        0.5728299385337745,
+        0.6531261542513132,
+        0.7799263799108315
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          4,
+          0,
+          0,
+          0,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          2,
+          0,
+          2
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.4706349206349206,
+      "macro_precision": 0.44166666666666665,
+      "macro_recall": 0.5083333333333333,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 0.8571428571428571,
+          "precision": 0.75,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 0.0,
+          "precision": 0.0,
+          "recall": 0.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.5,
+          "precision": 0.5,
+          "recall": 0.5,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 0,
+        "hello": 5,
+        "help": 4,
+        "namaste": 5,
+        "ok": 0,
+        "thankyou": 4
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.5160518949237024,
+          "prediction": "hello",
+          "probabilities": [
+            0.041958896639007384,
+            0.5160518949237024,
+            0.07940707114995105,
+            0.28781253606833596,
+            0.023775257313684153,
+            0.05099434390531888
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.581447959993419,
+          "prediction": "help",
+          "probabilities": [
+            0.09703949579199571,
+            0.07285100337905491,
+            0.581447959993419,
+            0.1323603511783254,
+            0.05132354102503816,
+            0.06497764863216669
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.2859159798965851,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.1013068944806781,
+            0.2065246030500203,
+            0.20488475302116893,
+            0.16660749415949516,
+            0.034760275392052155,
+            0.2859159798965851
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.7630578802176069,
+          "prediction": "hello",
+          "probabilities": [
+            0.022872938364348807,
+            0.7630578802176069,
+            0.07725984777409986,
+            0.05671833904478988,
+            0.019880946221047725,
+            0.06021004837810689
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.5642119170741299,
+          "prediction": "hello",
+          "probabilities": [
+            0.06154874288381284,
+            0.5642119170741299,
+            0.11220342287239492,
+            0.21502580862669107,
+            0.027545681672310626,
+            0.0194644268706605
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.7799263799108315,
+          "prediction": "hello",
+          "probabilities": [
+            0.02200188971665128,
+            0.7799263799108315,
+            0.056687146189036745,
+            0.10546667023070856,
+            0.023764316871205893,
+            0.012153597081566438
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.6647603347441553,
+          "prediction": "hello",
+          "probabilities": [
+            0.03579362945900426,
+            0.6647603347441553,
+            0.05530151096056588,
+            0.16486209833759352,
+            0.024842005109278496,
+            0.05444042138940254
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.49426205980897414,
+          "prediction": "namaste",
+          "probabilities": [
+            0.09997217109632177,
+            0.13617565501702886,
+            0.0763066280496625,
+            0.49426205980897414,
+            0.03302957467017934,
+            0.16025391135783348
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.49630979845324263,
+          "prediction": "namaste",
+          "probabilities": [
+            0.06949753957920322,
+            0.18754932947502023,
+            0.0692913435512265,
+            0.49630979845324263,
+            0.030044898258710435,
+            0.14730709068259706
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.6747562541783768,
+          "prediction": "namaste",
+          "probabilities": [
+            0.06058576867226478,
+            0.1152350460717738,
+            0.06417473716337734,
+            0.6747562541783768,
+            0.03551734050806153,
+            0.04973085340614602
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.6859083908397846,
+          "prediction": "help",
+          "probabilities": [
+            0.07991067524374636,
+            0.06961074743686303,
+            0.6859083908397846,
+            0.07857807634919767,
+            0.0531295930629645,
+            0.032862517067444114
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.5884386468367017,
+          "prediction": "help",
+          "probabilities": [
+            0.1263536933298168,
+            0.07830240737781674,
+            0.5884386468367017,
+            0.09430873064953436,
+            0.051255277651527695,
+            0.06134124415460263
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.5871280703745887,
+          "prediction": "help",
+          "probabilities": [
+            0.12756244693433422,
+            0.09359096670585608,
+            0.5871280703745887,
+            0.07800590713905263,
+            0.04880795859475613,
+            0.06490465025141222
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6182236127727867,
+          "prediction": "namaste",
+          "probabilities": [
+            0.10902407650249599,
+            0.10804166865167815,
+            0.08136395085006902,
+            0.6182236127727867,
+            0.03766781632476748,
+            0.045678874898202465
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.4708988185869272,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.05961431960293639,
+            0.10717612083546488,
+            0.1934495366284893,
+            0.12530102482808797,
+            0.04356017951809405,
+            0.4708988185869272
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.27207283921829917,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.24859497565976285,
+            0.10563791260358898,
+            0.20459449071267435,
+            0.27207283921829917,
+            0.047812246631355186,
+            0.12128753517431876
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.4897480730056193,
+          "prediction": "namaste",
+          "probabilities": [
+            0.056550171845334035,
+            0.0796094545149159,
+            0.054677774055768104,
+            0.4897480730056193,
+            0.03232781468460858,
+            0.287086711893754
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.5227235724125018,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.05797478887842778,
+            0.11131290483915501,
+            0.04500977570842677,
+            0.2375993977310471,
+            0.025379560430441678,
+            0.5227235724125018
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 1,
+      "rejection_rate_at_080": 1.0
+    },
+    "svm_rbf_c10": {
+      "accepted_accuracy_at_080": 1.0,
+      "accuracy": 0.8333333333333334,
+      "confidence_quantiles": [
+        0.31045983995796966,
+        0.5351347745083855,
+        0.6002990816660162,
+        0.6687172870596764,
+        0.8219100206844062
+      ],
+      "confusion_matrix": [
+        [
+          1,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          4,
+          0,
+          1,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          3,
+          0,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          1,
+          0,
+          3
+        ]
+      ],
+      "diagnostic_threshold": 0.8,
+      "labels": [
+        "fuck off",
+        "hello",
+        "help",
+        "namaste",
+        "ok",
+        "thankyou"
+      ],
+      "macro_f1": 0.8873015873015873,
+      "macro_precision": 0.9,
+      "macro_recall": 0.8833333333333333,
+      "n": 18,
+      "per_class": {
+        "fuck off": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "hello": {
+          "f1-score": 0.8,
+          "precision": 0.8,
+          "recall": 0.8,
+          "support": 5.0
+        },
+        "help": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 3.0
+        },
+        "namaste": {
+          "f1-score": 0.6666666666666666,
+          "precision": 0.6,
+          "recall": 0.75,
+          "support": 4.0
+        },
+        "ok": {
+          "f1-score": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "support": 1.0
+        },
+        "thankyou": {
+          "f1-score": 0.8571428571428571,
+          "precision": 1.0,
+          "recall": 0.75,
+          "support": 4.0
+        }
+      },
+      "prediction_distribution": {
+        "fuck off": 1,
+        "hello": 5,
+        "help": 3,
+        "namaste": 5,
+        "ok": 1,
+        "thankyou": 3
+      },
+      "predictions": [
+        {
+          "confidence_max": 0.6266660019006433,
+          "prediction": "hello",
+          "probabilities": [
+            0.014294894662249992,
+            0.6266660019006433,
+            0.1456948174063212,
+            0.17955578542661257,
+            0.02156466782831183,
+            0.012223832775861287
+          ],
+          "sample_id": "0",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.48675018686546995,
+          "prediction": "ok",
+          "probabilities": [
+            0.041657442706221376,
+            0.07851835423730609,
+            0.48675018686546995,
+            0.29337139750358887,
+            0.05417311830221879,
+            0.04552950038519484
+          ],
+          "sample_id": "1",
+          "truth": "ok"
+        },
+        {
+          "confidence_max": 0.3478229110963694,
+          "prediction": "namaste",
+          "probabilities": [
+            0.0606625006414563,
+            0.2512161265532332,
+            0.165108601099076,
+            0.3478229110963694,
+            0.033456494810375256,
+            0.14173336579948992
+          ],
+          "sample_id": "2",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.8219100206844062,
+          "prediction": "hello",
+          "probabilities": [
+            0.013034272862876384,
+            0.8219100206844062,
+            0.08846752757589553,
+            0.028802993736137084,
+            0.018602883095386883,
+            0.02918230204529809
+          ],
+          "sample_id": "3",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.5667905873699279,
+          "prediction": "hello",
+          "probabilities": [
+            0.040907732507764416,
+            0.5667905873699279,
+            0.21999824060079823,
+            0.12797333324989424,
+            0.029931169276989668,
+            0.01439893699462574
+          ],
+          "sample_id": "4",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.8018394921348686,
+          "prediction": "hello",
+          "probabilities": [
+            0.015421763180192356,
+            0.8018394921348686,
+            0.10272686013921921,
+            0.03715751309113295,
+            0.024964770332860108,
+            0.01788960112172658
+          ],
+          "sample_id": "5",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.7684388916126926,
+          "prediction": "hello",
+          "probabilities": [
+            0.016369540902867873,
+            0.7684388916126926,
+            0.10345185085218389,
+            0.05552451279385202,
+            0.0234647435908449,
+            0.032750460247559246
+          ],
+          "sample_id": "6",
+          "truth": "hello"
+        },
+        {
+          "confidence_max": 0.6688197562489989,
+          "prediction": "namaste",
+          "probabilities": [
+            0.039091407747482466,
+            0.07665854891785795,
+            0.10117558463736064,
+            0.6688197562489989,
+            0.03277258688634939,
+            0.08148211556195062
+          ],
+          "sample_id": "7",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.6504792946928103,
+          "prediction": "namaste",
+          "probabilities": [
+            0.03097537925327609,
+            0.1032440977187228,
+            0.09572877012989858,
+            0.6504792946928103,
+            0.03162281153531694,
+            0.08794964666997561
+          ],
+          "sample_id": "8",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.7205764118686888,
+          "prediction": "namaste",
+          "probabilities": [
+            0.026760828455122634,
+            0.06995804091028683,
+            0.10246471846315845,
+            0.7205764118686888,
+            0.036718566796077046,
+            0.04352143350666622
+          ],
+          "sample_id": "9",
+          "truth": "namaste"
+        },
+        {
+          "confidence_max": 0.5915594936940596,
+          "prediction": "help",
+          "probabilities": [
+            0.04979319692196237,
+            0.10093190886188129,
+            0.5915594936940596,
+            0.1916650361903228,
+            0.0490436560415869,
+            0.017006708290187106
+          ],
+          "sample_id": "10",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.5245828368878714,
+          "prediction": "help",
+          "probabilities": [
+            0.06301054998764491,
+            0.11599704790685883,
+            0.5245828368878714,
+            0.21930461390303385,
+            0.04791776387280174,
+            0.029187187441788894
+          ],
+          "sample_id": "11",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.5907457077072995,
+          "prediction": "help",
+          "probabilities": [
+            0.06333058436701017,
+            0.13247942663070778,
+            0.5907457077072995,
+            0.12618688035831085,
+            0.048662564463645655,
+            0.038594836473026334
+          ],
+          "sample_id": "12",
+          "truth": "help"
+        },
+        {
+          "confidence_max": 0.6090386696379728,
+          "prediction": "namaste",
+          "probabilities": [
+            0.044360121879195163,
+            0.09474024498696873,
+            0.1741993742668746,
+            0.6090386696379728,
+            0.03925962179650308,
+            0.03840196743248566
+          ],
+          "sample_id": "13",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.37049102007263457,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.02637045897247001,
+            0.0974271875686994,
+            0.1096525616705018,
+            0.37049102007263457,
+            0.03865470262549457,
+            0.35740406909019956
+          ],
+          "sample_id": "14",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.31045983995796966,
+          "prediction": "fuck off",
+          "probabilities": [
+            0.3021183320612426,
+            0.11822632515187326,
+            0.15628263532216705,
+            0.31045983995796966,
+            0.04329751108346679,
+            0.06961535642328084
+          ],
+          "sample_id": "15",
+          "truth": "fuck off"
+        },
+        {
+          "confidence_max": 0.591005406407685,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.03273344053544803,
+            0.035439716958129704,
+            0.05341220074931535,
+            0.2532790716699076,
+            0.034130163679514,
+            0.591005406407685
+          ],
+          "sample_id": "16",
+          "truth": "thankyou"
+        },
+        {
+          "confidence_max": 0.6684098794917086,
+          "prediction": "thankyou",
+          "probabilities": [
+            0.026524455564180482,
+            0.05957225806709702,
+            0.05483012642265253,
+            0.16576925152095057,
+            0.02489402893341113,
+            0.6684098794917086
+          ],
+          "sample_id": "17",
+          "truth": "thankyou"
+        }
+      ],
+      "probability_argmax_disagreements": 3,
+      "rejection_rate_at_080": 0.8888888888888888
+    }
+  },
+  "winner": "svm_rbf_c10"
+}

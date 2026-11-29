@@ -1,0 +1,7 @@
+true/predicted,fuck off,hello,help,namaste,ok,thankyou
+fuck off,6,0,0,0,0,1
+hello,0,32,0,0,0,0
+help,0,2,11,0,0,0
+namaste,0,1,0,18,0,0
+ok,0,0,0,0,6,0
+thankyou,0,0,0,1,0,16

@@ -1,0 +1,37 @@
+✔ frontend API accepts actual Stage E/F Flask test-client contract and one stable event (4978.45175ms)
+✔ start checks health and session before browser camera; stop releases and deletes (4.881417ms)
+✔ dispose/unmount releases resources and prevents further start (0.273583ms)
+✔ camera resolving after unmount is immediately released (4.025583ms)
+✔ late session creation after stop is deleted (0.540084ms)
+✔ old backend fails before camera acquisition (0.495584ms)
+✔ camera permission denied and unsupported camera are explained (0.452125ms)
+✔ camera disconnect stops detection (0.238042ms)
+✔ switch releases previous camera before acquiring another (0.300458ms)
+✔ bounded JPEG capture does not mirror pixels or call server camera (1.013333ms)
+✔ only one frame request is scheduled while a request is pending (2.3765ms)
+✔ raw and stable predictions never append words; accepted event speaks multiword once (0.531625ms)
+✔ same sign with a new backend event ID is intentionally repeated (0.279667ms)
+✔ rejected prediction and neutral reset do not speak or add text (0.300833ms)
+✔ stale response after stop cannot update sentence or speak (0.815291ms)
+✔ clear confirms backend reset and replaces session without reopening camera (0.372583ms)
+✔ clear invalidates old in-flight acceptance (0.642333ms)
+✔ failed clear does not claim successful reset (0.314708ms)
+✔ network/session failure stops safely; new start uses a fresh session (0.245291ms)
+✔ empty video and null encoding fail without upload (0.234292ms)
+✔ API uses multipart image and explicit session header, no manual Content-Type (46.902208ms)
+✔ API session, sentence, clear and delete contracts (0.390333ms)
+✔ API timeout and cancellation are distinguished (12.70425ms)
+✔ API invalid session, network, malformed JSON and HTTP errors are understandable (0.610542ms)
+✔ unexpected recognition and ended sessions fail closed (0.190833ms)
+✔ stop keeps the last synchronized sentence and invalidates pending acceptance (8.038583ms)
+✔ first prediction has bounded longer timeout; normal prediction still times out (99.907791ms)
+✔ warm-up also times out rather than waiting indefinitely (11.870125ms)
+✔ controller requests warm-up once, then uses normal requests (2.114334ms)
+ℹ tests 29
+ℹ suites 0
+ℹ pass 29
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 5126.743125

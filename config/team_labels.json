@@ -1,0 +1,6 @@
+{
+  "version": 1,
+  "verified_labels": ["hello", "namaste", "help", "ok"],
+  "additional_labels": [],
+  "excluded_labels": ["thankyou", "fuck off"]
+}

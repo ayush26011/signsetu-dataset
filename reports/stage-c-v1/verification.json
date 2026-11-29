@@ -1,0 +1,98 @@
+{
+  "backup": "/Users/ayushtiwari/signsetu-stage-c-backups/20261128T182625Z",
+  "camera_hardware_test": "NOT EXECUTED: avoid active backend camera interference",
+  "created_since_stage_b": [
+    "COLLECTION_STAGE_C.md",
+    "signsetu_ml/features.py",
+    "signsetu_ml/quality.py",
+    "signsetu_ml/collection.py",
+    "validate_collection.py",
+    "tests/test_collection.py",
+    "reports/stage-c-v1/legacy_quality_report.json",
+    "reports/stage-c-v1/verification.json"
+  ],
+  "dependency_changes": false,
+  "legacy_quality": {
+    "known_participants": 0,
+    "known_sessions": 0,
+    "near_duplicate_flags": 3,
+    "samples": 94,
+    "samples_deleted": 0
+  },
+  "limitations": [
+    "Single-frame, single-hand only; gesture semantics unverified",
+    "No recognition accuracy evaluation",
+    "Diversity thresholds are configurable heuristics",
+    "GUI camera/permissions/disconnect not hardware-tested",
+    "Legacy production backends intentionally not migrated",
+    "Participant-separated data collection remains required"
+  ],
+  "modified_since_stage_b": [
+    "collect_data.py",
+    "train_sign_model.py"
+  ],
+  "protected_hashes": {
+    "data/clean/legacy-v1/quarantine.json": {
+      "after": "5bdb242a6bcee4d4d84f4ae4cbb23a6dc4ab64c9d18c5467d6dea0914b6f8ff6",
+      "before": "5bdb242a6bcee4d4d84f4ae4cbb23a6dc4ab64c9d18c5467d6dea0914b6f8ff6",
+      "unchanged": true
+    },
+    "data/clean/legacy-v1/samples.csv": {
+      "after": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+      "before": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+      "unchanged": true
+    },
+    "data/clean/legacy-v1/validation_report.json": {
+      "after": "77d1d302d7a91e8b2ada8b11ba1fa48eae2b751cb5d282352957c390bc317ab4",
+      "before": "77d1d302d7a91e8b2ada8b11ba1fa48eae2b751cb5d282352957c390bc317ab4",
+      "unchanged": true
+    },
+    "label_encoder.pkl": {
+      "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "unchanged": true
+    },
+    "sign_data.csv": {
+      "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "unchanged": true
+    },
+    "sign_model.pkl": {
+      "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "unchanged": true
+    }
+  },
+  "real_samples_collected": 0,
+  "repository_checks": [
+    {
+      "changed_existing_since_stage_b": [],
+      "git_status": "",
+      "repo": "/Users/ayushtiwari/signsetufrontend/signsetu-final"
+    },
+    {
+      "changed_existing_since_stage_b": [
+        "collect_data.py",
+        "train_sign_model.py"
+      ],
+      "git_status": " M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? COLLECTION_STAGE_C.md\n?? DATASET_SCHEMA.md\n?? data/clean/\n?? reports/\n?? signsetu_ml/\n?? tests/\n?? validate_collection.py\n?? validate_dataset.py\n",
+      "repo": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset"
+    },
+    {
+      "changed_existing_since_stage_b": [],
+      "git_status": " M README.md\n M app.py\n?? .agent/\n",
+      "repo": "/Users/ayushtiwari/signsetudataset/signsetu-dataset-final"
+    }
+  ],
+  "servers_restarted": false,
+  "stage": "C only",
+  "tests": {
+    "diff_check": "passed",
+    "passed": 24,
+    "stage_b": 13,
+    "stage_c": 11,
+    "syntax": "passed",
+    "trainer_validate_only": "passed"
+  },
+  "training_executed": false
+}

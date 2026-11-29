@@ -1,0 +1,11 @@
+# Separate DESKTOP collection/training environment; do not install into running backend.
+# A single GUI-capable contrib provider satisfies MediaPipe and cv2.imshow.
+# Existing requirements.txt and installed dependency versions are unchanged.
+mediapipe==0.10.9
+opencv-contrib-python==4.12.0.88
+numpy==2.0.2
+scipy==1.13.1
+scikit-learn==1.6.1
+joblib==1.5.3
+matplotlib==3.9.4
+protobuf==3.20.3

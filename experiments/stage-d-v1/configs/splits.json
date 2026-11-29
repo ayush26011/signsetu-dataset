@@ -1,0 +1,513 @@
+{
+  "class_counts": {
+    "test": {
+      "fuck off": 2,
+      "hello": 7,
+      "help": 3,
+      "namaste": 3,
+      "ok": 4,
+      "thankyou": 2
+    },
+    "train": {
+      "fuck off": 4,
+      "hello": 20,
+      "help": 7,
+      "namaste": 12,
+      "ok": 1,
+      "thankyou": 11
+    },
+    "validation": {
+      "fuck off": 1,
+      "hello": 5,
+      "help": 3,
+      "namaste": 4,
+      "ok": 1,
+      "thankyou": 4
+    }
+  },
+  "group_count": 91,
+  "grouping_rms_threshold": 0.008,
+  "independent_user_evaluation": false,
+  "inner_fold": 0,
+  "method": "stratified_group_folds_first_label_covered",
+  "outer_fold": 1,
+  "partitions": {
+    "test": [
+      {
+        "group": 0,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:1"
+      },
+      {
+        "group": 3,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:4"
+      },
+      {
+        "group": 6,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:7"
+      },
+      {
+        "group": 13,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:15"
+      },
+      {
+        "group": 13,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:16"
+      },
+      {
+        "group": 13,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:17"
+      },
+      {
+        "group": 16,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:18"
+      },
+      {
+        "group": 19,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:21"
+      },
+      {
+        "group": 24,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:26"
+      },
+      {
+        "group": 32,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:34"
+      },
+      {
+        "group": 37,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:39"
+      },
+      {
+        "group": 43,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:45"
+      },
+      {
+        "group": 50,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:52"
+      },
+      {
+        "group": 52,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:54"
+      },
+      {
+        "group": 59,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:61"
+      },
+      {
+        "group": 60,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:62"
+      },
+      {
+        "group": 69,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:71"
+      },
+      {
+        "group": 75,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:77"
+      },
+      {
+        "group": 78,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:80"
+      },
+      {
+        "group": 83,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:85"
+      },
+      {
+        "group": 90,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:92"
+      }
+    ],
+    "train": [
+      {
+        "group": 1,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:2"
+      },
+      {
+        "group": 2,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:3"
+      },
+      {
+        "group": 4,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:5"
+      },
+      {
+        "group": 5,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:6"
+      },
+      {
+        "group": 7,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:9"
+      },
+      {
+        "group": 8,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:10"
+      },
+      {
+        "group": 9,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:11"
+      },
+      {
+        "group": 11,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:13"
+      },
+      {
+        "group": 17,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:19"
+      },
+      {
+        "group": 18,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:20"
+      },
+      {
+        "group": 20,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:22"
+      },
+      {
+        "group": 21,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:23"
+      },
+      {
+        "group": 22,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:24"
+      },
+      {
+        "group": 23,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:25"
+      },
+      {
+        "group": 27,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:29"
+      },
+      {
+        "group": 28,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:30"
+      },
+      {
+        "group": 29,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:31"
+      },
+      {
+        "group": 30,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:32"
+      },
+      {
+        "group": 31,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:33"
+      },
+      {
+        "group": 35,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:37"
+      },
+      {
+        "group": 36,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:38"
+      },
+      {
+        "group": 38,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:40"
+      },
+      {
+        "group": 40,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:42"
+      },
+      {
+        "group": 41,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:43"
+      },
+      {
+        "group": 42,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:44"
+      },
+      {
+        "group": 45,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:47"
+      },
+      {
+        "group": 46,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:48"
+      },
+      {
+        "group": 48,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:50"
+      },
+      {
+        "group": 49,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:51"
+      },
+      {
+        "group": 51,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:53"
+      },
+      {
+        "group": 49,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:55"
+      },
+      {
+        "group": 54,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:56"
+      },
+      {
+        "group": 56,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:58"
+      },
+      {
+        "group": 57,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:59"
+      },
+      {
+        "group": 61,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:63"
+      },
+      {
+        "group": 63,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:65"
+      },
+      {
+        "group": 64,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:66"
+      },
+      {
+        "group": 65,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:67"
+      },
+      {
+        "group": 67,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:69"
+      },
+      {
+        "group": 68,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:70"
+      },
+      {
+        "group": 70,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:72"
+      },
+      {
+        "group": 71,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:73"
+      },
+      {
+        "group": 72,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:74"
+      },
+      {
+        "group": 74,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:76"
+      },
+      {
+        "group": 77,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:79"
+      },
+      {
+        "group": 79,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:81"
+      },
+      {
+        "group": 80,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:82"
+      },
+      {
+        "group": 81,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:83"
+      },
+      {
+        "group": 84,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:86"
+      },
+      {
+        "group": 85,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:87"
+      },
+      {
+        "group": 87,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:89"
+      },
+      {
+        "group": 88,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:90"
+      },
+      {
+        "group": 89,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:91"
+      },
+      {
+        "group": 91,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:93"
+      },
+      {
+        "group": 93,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:95"
+      }
+    ],
+    "validation": [
+      {
+        "group": 10,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:12"
+      },
+      {
+        "group": 12,
+        "label": "ok",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:14"
+      },
+      {
+        "group": 25,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:27"
+      },
+      {
+        "group": 26,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:28"
+      },
+      {
+        "group": 33,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:35"
+      },
+      {
+        "group": 34,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:36"
+      },
+      {
+        "group": 39,
+        "label": "hello",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:41"
+      },
+      {
+        "group": 44,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:46"
+      },
+      {
+        "group": 47,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:49"
+      },
+      {
+        "group": 55,
+        "label": "namaste",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:57"
+      },
+      {
+        "group": 58,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:60"
+      },
+      {
+        "group": 62,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:64"
+      },
+      {
+        "group": 66,
+        "label": "help",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:68"
+      },
+      {
+        "group": 73,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:75"
+      },
+      {
+        "group": 76,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:78"
+      },
+      {
+        "group": 82,
+        "label": "fuck off",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:84"
+      },
+      {
+        "group": 86,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:88"
+      },
+      {
+        "group": 92,
+        "label": "thankyou",
+        "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:94"
+      }
+    ]
+  },
+  "seed": 42
+}

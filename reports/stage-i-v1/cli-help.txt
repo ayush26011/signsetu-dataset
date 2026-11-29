@@ -1,0 +1,13 @@
+usage: team_data.py [-h] [--labels-config LABELS_CONFIG]
+                    {collect,export,combine,validate,inspect,train,evaluate,versions}
+                    ...
+
+Stage I commands; collection only opens a camera on explicit collect
+invocation.
+
+positional arguments:
+  {collect,export,combine,validate,inspect,train,evaluate,versions}
+
+optional arguments:
+  -h, --help            show this help message and exit
+  --labels-config LABELS_CONFIG

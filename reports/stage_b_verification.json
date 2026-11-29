@@ -1,0 +1,122 @@
+{
+  "backup": "/Users/ayushtiwari/signsetu-stage-b-backups/20261128T181456Z",
+  "backup_hash_verification": "passed for all backed-up files",
+  "clean_outputs": {
+    "quarantine.json": "5bdb242a6bcee4d4d84f4ae4cbb23a6dc4ab64c9d18c5467d6dea0914b6f8ff6",
+    "samples.csv": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+    "validation_report.json": "77d1d302d7a91e8b2ada8b11ba1fa48eae2b751cb5d282352957c390bc317ab4"
+  },
+  "created_files": [
+    "DATASET_SCHEMA.md",
+    "validate_dataset.py",
+    "signsetu_ml/__init__.py",
+    "signsetu_ml/schema.py",
+    "signsetu_ml/dataset.py",
+    "tests/test_dataset.py",
+    "data/clean/legacy-v1/samples.csv",
+    "data/clean/legacy-v1/validation_report.json",
+    "data/clean/legacy-v1/quarantine.json",
+    "reports/stage_b_verification.json"
+  ],
+  "limitations": [
+    "Legacy metadata remains unknown",
+    "No model training or accuracy evaluation",
+    "No webcam/collector hardware test",
+    "Single-writer collector only",
+    "Second repository intentionally unchanged"
+  ],
+  "modified_files": [
+    "collect_data.py",
+    "train_sign_model.py"
+  ],
+  "repositories": [
+    {
+      "changed_existing_files": [],
+      "git_status": "",
+      "protected_artifacts": {
+        "README.md": {
+          "after": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+          "before": "a460b4dc7e6392e76aa54d844c9261b8db0adb7f967ba8300526456f1dcf5fb4",
+          "unchanged": true
+        }
+      },
+      "root": "/Users/ayushtiwari/signsetufrontend/signsetu-final"
+    },
+    {
+      "changed_existing_files": [
+        "collect_data.py",
+        "train_sign_model.py"
+      ],
+      "git_status": " M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? DATASET_SCHEMA.md\n?? data/clean/\n?? reports/\n?? signsetu_ml/\n?? tests/\n?? validate_dataset.py\n",
+      "protected_artifacts": {
+        "README.md": {
+          "after": "68d9a872422b8c48740420af96bccc4b85720980498dc613e20cc99f2e53e808",
+          "before": "68d9a872422b8c48740420af96bccc4b85720980498dc613e20cc99f2e53e808",
+          "unchanged": true
+        },
+        "app.py": {
+          "after": "38c6a94e2f05ceb87cae96c4073225a94b558e0cbb531ee7246e385bc0c1e864",
+          "before": "38c6a94e2f05ceb87cae96c4073225a94b558e0cbb531ee7246e385bc0c1e864",
+          "unchanged": true
+        },
+        "label_encoder.pkl": {
+          "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+          "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+          "unchanged": true
+        },
+        "sign_data.csv": {
+          "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+          "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+          "unchanged": true
+        },
+        "sign_model.pkl": {
+          "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+          "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+          "unchanged": true
+        }
+      },
+      "root": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset"
+    },
+    {
+      "changed_existing_files": [],
+      "git_status": " M README.md\n M app.py\n?? .agent/\n",
+      "protected_artifacts": {
+        "README.md": {
+          "after": "d984750f7b2e53d06c291ab82f4c02f399ddd222a41d770c1f0c9043eccfb059",
+          "before": "d984750f7b2e53d06c291ab82f4c02f399ddd222a41d770c1f0c9043eccfb059",
+          "unchanged": true
+        },
+        "app.py": {
+          "after": "1a445165897e67b9e69b4fb59b39034793be9142907d609f438d09840149fbd2",
+          "before": "1a445165897e67b9e69b4fb59b39034793be9142907d609f438d09840149fbd2",
+          "unchanged": true
+        },
+        "label_encoder.pkl": {
+          "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+          "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+          "unchanged": true
+        },
+        "sign_data.csv": {
+          "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+          "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+          "unchanged": true
+        },
+        "sign_model.pkl": {
+          "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+          "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+          "unchanged": true
+        }
+      },
+      "root": "/Users/ayushtiwari/signsetudataset/signsetu-dataset-final"
+    }
+  ],
+  "stage": "B only",
+  "tests": {
+    "camera_collection_executed": false,
+    "dataset_unittests": 13,
+    "diff_check": "passed",
+    "result": "passed",
+    "syntax": "passed",
+    "training_executed": false
+  }
+}

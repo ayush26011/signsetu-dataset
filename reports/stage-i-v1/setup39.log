@@ -1,0 +1,58 @@
+Collecting mediapipe==0.10.9
+  Using cached mediapipe-0.10.9-cp39-cp39-macosx_11_0_universal2.whl (47.1 MB)
+Collecting opencv-contrib-python==4.12.0.88
+  Downloading opencv_contrib_python-4.12.0.88-cp37-abi3-macosx_13_0_arm64.whl (46.9 MB)
+Collecting numpy==2.0.2
+  Using cached numpy-2.0.2-cp39-cp39-macosx_14_0_arm64.whl (5.3 MB)
+Collecting scipy==1.13.1
+  Using cached scipy-1.13.1-cp39-cp39-macosx_12_0_arm64.whl (30.3 MB)
+Collecting scikit-learn==1.6.1
+  Using cached scikit_learn-1.6.1-cp39-cp39-macosx_12_0_arm64.whl (11.1 MB)
+Collecting joblib==1.5.3
+  Using cached joblib-1.5.3-py3-none-any.whl (309 kB)
+Collecting matplotlib==3.9.4
+  Using cached matplotlib-3.9.4-cp39-cp39-macosx_11_0_arm64.whl (7.8 MB)
+Collecting protobuf==3.20.3
+  Using cached protobuf-3.20.3-py2.py3-none-any.whl (162 kB)
+Collecting flatbuffers>=2.0
+  Using cached flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Collecting sounddevice>=0.4.4
+  Downloading sounddevice-0.5.6-py3-none-macosx_10_6_x86_64.macosx_10_6_universal2.whl (1.0 MB)
+Collecting absl-py
+  Using cached absl_py-2.3.1-py3-none-any.whl (135 kB)
+Collecting attrs>=19.1.0
+  Downloading attrs-26.1.0-py3-none-any.whl (67 kB)
+Collecting threadpoolctl>=3.1.0
+  Downloading threadpoolctl-3.7.0-py3-none-any.whl (26 kB)
+Collecting python-dateutil>=2.7
+  Downloading python_dateutil-3.0.0-py2.py3-none-any.whl (94 kB)
+Collecting cycler>=0.10
+  Using cached cycler-0.12.1-py3-none-any.whl (8.3 kB)
+Collecting fonttools>=4.22.0
+  Using cached fonttools-4.60.2-cp39-cp39-macosx_10_9_universal2.whl (2.9 MB)
+Collecting contourpy>=1.0.1
+  Using cached contourpy-1.3.0-cp39-cp39-macosx_11_0_arm64.whl (249 kB)
+Collecting pillow>=8
+  Using cached pillow-11.3.0-cp39-cp39-macosx_11_0_arm64.whl (4.7 MB)
+Collecting packaging>=20.0
+  Downloading packaging-26.3-py3-none-any.whl (129 kB)
+Collecting pyparsing>=2.3.1
+  Downloading pyparsing-3.3.3-py3-none-any.whl (126 kB)
+Collecting kiwisolver>=1.3.1
+  Using cached kiwisolver-1.4.7-cp39-cp39-macosx_11_0_arm64.whl (64 kB)
+Collecting importlib-resources>=3.2.0
+  Using cached importlib_resources-6.5.2-py3-none-any.whl (37 kB)
+Collecting zipp>=3.1.0
+  Downloading zipp-3.23.1-py3-none-any.whl (10 kB)
+Collecting tzdata
+  Downloading tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Collecting six>=1.6
+  Using cached six-1.17.0-py2.py3-none-any.whl (11 kB)
+Collecting cffi
+  Using cached cffi-2.0.0-cp39-cp39-macosx_11_0_arm64.whl (180 kB)
+Collecting pycparser
+  Using cached pycparser-2.23-py3-none-any.whl (118 kB)
+Installing collected packages: zipp, tzdata, six, pycparser, numpy, python-dateutil, pyparsing, pillow, packaging, kiwisolver, importlib-resources, fonttools, cycler, contourpy, cffi, threadpoolctl, sounddevice, scipy, protobuf, opencv-contrib-python, matplotlib, joblib, flatbuffers, attrs, absl-py, scikit-learn, mediapipe
+Successfully installed absl-py-2.3.1 attrs-26.1.0 cffi-2.0.0 contourpy-1.3.0 cycler-0.12.1 flatbuffers-25.12.19 fonttools-4.60.2 importlib-resources-6.5.2 joblib-1.5.3 kiwisolver-1.4.7 matplotlib-3.9.4 mediapipe-0.10.9 numpy-2.0.2 opencv-contrib-python-4.12.0.88 packaging-26.3 pillow-11.3.0 protobuf-3.20.3 pycparser-2.23 pyparsing-3.3.3 python-dateutil-3.0.0 scikit-learn-1.6.1 scipy-1.13.1 six-1.17.0 sounddevice-0.5.6 threadpoolctl-3.7.0 tzdata-2026.6 zipp-3.23.1
+WARNING: You are using pip version 21.2.4; however, version 26.0.1 is available.
+You should consider upgrading via the '/private/tmp/signsetu-stage-i-team-env39/bin/python -m pip install --upgrade pip' command.

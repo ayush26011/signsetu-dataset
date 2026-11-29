@@ -1,0 +1,108 @@
+{
+  "stage": "I",
+  "status": "Software implementation verified; real team collection and fresh native camera readiness remain unverified",
+  "backup_manifest": "/Users/ayushtiwari/signsetu-stage-i-backups/20261129T054226Z/manifest.json",
+  "backup_verified": true,
+  "unchanged_original_files": 280,
+  "modified_files": [
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/.gitignore",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/collect_data.py",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/signsetu_ml/collection.py"
+  ],
+  "created_files": [
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/config/team_labels.json",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/signsetu_ml/team.py",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/team_data.py",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/tests/test_team.py",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/requirements-team.txt",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/TEAM_DATA_COLLECTION_GUIDE.md",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/TEAM_TRAINING_GUIDE.md"
+  ],
+  "report_directory": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/reports/stage-i-v1",
+  "production": {
+    "model": "RandomForestClassifier",
+    "trees": 300,
+    "request_claimed_trees": 400,
+    "feature_count": 42,
+    "schema": "signsetu.landmarks.xy-wrist.v1",
+    "threshold": 0.8,
+    "hashes": {
+      "sign_model.pkl": {
+        "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+        "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f"
+      },
+      "label_encoder.pkl": {
+        "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+        "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b"
+      },
+      "sign_data.csv": {
+        "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+        "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215"
+      }
+    }
+  },
+  "tests": {
+    "existing_and_new_backend_pipeline": {
+      "passed": 119,
+      "failed": 0,
+      "skipped": 0
+    },
+    "new_team_tests": 23,
+    "fresh_environment_team_tests": {
+      "passed": 23,
+      "failed": 0
+    },
+    "frontend": {
+      "passed": 29,
+      "failed": 0
+    },
+    "cli_workflows": "inspect/export/validate/combine/train/evaluate/versions exercised end to end on temporary software fixtures; collection delegates to mocked camera invocation",
+    "native_fresh_environment_probe": "MediaPipe initialized GL/TFLite but blank-image processing did not finish after approximately 80 seconds; test-only process terminated. Not passed.",
+    "physical_webcam": "NOT EXECUTED",
+    "actual_team_samples_collected": 0,
+    "real_candidate_models_created": 0,
+    "synthetic_training": "Temporary software fixtures only, no retained training data or real-world metrics"
+  },
+  "legacy_validation": {
+    "records": 94,
+    "accepted_for_team": 0,
+    "rejected": 94,
+    "reason": "Unknown required identity metadata and/or excluded labels; original legacy data preserved"
+  },
+  "setup": {
+    "profile": "requirements-team.txt",
+    "existing_dependencies_changed": false,
+    "fresh_python39_install": "passed",
+    "fresh_pip_check": "No broken requirements found",
+    "fresh_python311_venv": "Failed: machine interpreter encodings module unavailable; existing interpreter untouched",
+    "physical_collection_ready": "not established"
+  },
+  "training": {
+    "baseline_membership": "unknown; independent baseline generalization not claimed",
+    "candidate_grouping": "participant + namespaced session + near geometry components",
+    "minimum_participants": 5,
+    "all_enabled_classes_required": true,
+    "reproducibility": "Merged dataset bytes and test metrics reproducible; timestamps differ legitimately",
+    "automatic_promotion": false
+  },
+  "limitations": [
+    "Native camera readiness in fresh environment unverified",
+    "No real team data yet; no real candidate accuracy or superiority claimed",
+    "Unknown legacy participant membership prevents proven independent baseline comparison",
+    "Metadata authenticity and signing correctness require human review",
+    "Single-frame one-hand schema cannot represent dynamic/two-hand signs",
+    "Quadratic duplicate/group checks need profiling at larger scale",
+    "Existing pre-stage files and dependencies remain untracked in Git; release needs reviewed integration commit",
+    "Pre-existing .gitignore conflict markers preserved"
+  ],
+  "servers": {
+    "restarted": false,
+    "deployed": false,
+    "observed": "61709 Sun Nov 29 00:54:28 2026     /Library/Developer/CommandLineTools/Library/Frameworks/Python3.framework/Versions/3.9/Resources/Python.app/Contents/MacOS/Python\n27581 Sat Nov 28 22:46:22 2026     node\n"
+  },
+  "git_status": {
+    "/Users/ayushtiwari/signsetufrontend/signsetu-final": " M src/pages/LiveDetection.jsx\n M src/pages/Login.jsx\n?? .env.example\n?? backend/.env.example\n?? deployment/\n?? reports/\n?? src/detection/\n?? tests/\n?? verify_stage_g.py\n?? verify_stage_h.py\n",
+    "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset": " M .gitignore\n M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? .env.example\n?? COLLECTION_STAGE_C.md\n?? DATASET_SCHEMA.md\n?? TEAM_DATA_COLLECTION_GUIDE.md\n?? TEAM_TRAINING_GUIDE.md\n?? config/\n?? data/clean/\n?? experiments/\n?? gunicorn.conf.py\n?? production_wsgi.py\n?? report_stage_d.py\n?? reports/\n?? requirements-team.txt\n?? run_stage_d.py\n?? signsetu_ml/\n?? team_data.py\n?? tests/\n?? validate_collection.py\n?? validate_dataset.py\n?? verify_stage_e.py\n?? verify_stage_f.py\n",
+    "/Users/ayushtiwari/signsetudataset/signsetu-dataset-final": " M README.md\n M app.py\n?? .agent/\n"
+  }
+}

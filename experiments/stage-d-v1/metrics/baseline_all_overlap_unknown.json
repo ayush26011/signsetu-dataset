@@ -1,0 +1,1440 @@
+{
+  "accepted_accuracy_at_080": 1.0,
+  "accuracy": 0.9468085106382979,
+  "confidence_quantiles": [
+    0.29,
+    0.7991666666666666,
+    0.8983333333333333,
+    0.9491666666666666,
+    0.99
+  ],
+  "confusion_matrix": [
+    [
+      6,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    [
+      0,
+      32,
+      0,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      2,
+      11,
+      0,
+      0,
+      0
+    ],
+    [
+      0,
+      1,
+      0,
+      18,
+      0,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      0,
+      6,
+      0
+    ],
+    [
+      0,
+      0,
+      0,
+      1,
+      0,
+      16
+    ]
+  ],
+  "diagnostic_threshold": 0.8,
+  "labels": [
+    "fuck off",
+    "hello",
+    "help",
+    "namaste",
+    "ok",
+    "thankyou"
+  ],
+  "macro_f1": 0.9472520603302451,
+  "macro_precision": 0.9671384343210968,
+  "macro_recall": 0.9319735991562617,
+  "n": 94,
+  "per_class": {
+    "fuck off": {
+      "f1-score": 0.9230769230769231,
+      "precision": 1.0,
+      "recall": 0.8571428571428571,
+      "support": 7.0
+    },
+    "hello": {
+      "f1-score": 0.9552238805970149,
+      "precision": 0.9142857142857143,
+      "recall": 1.0,
+      "support": 32.0
+    },
+    "help": {
+      "f1-score": 0.9166666666666666,
+      "precision": 1.0,
+      "recall": 0.8461538461538461,
+      "support": 13.0
+    },
+    "namaste": {
+      "f1-score": 0.9473684210526315,
+      "precision": 0.9473684210526315,
+      "recall": 0.9473684210526315,
+      "support": 19.0
+    },
+    "ok": {
+      "f1-score": 1.0,
+      "precision": 1.0,
+      "recall": 1.0,
+      "support": 6.0
+    },
+    "thankyou": {
+      "f1-score": 0.9411764705882353,
+      "precision": 0.9411764705882353,
+      "recall": 0.9411764705882353,
+      "support": 17.0
+    }
+  },
+  "prediction_distribution": {
+    "fuck off": 6,
+    "hello": 35,
+    "help": 11,
+    "namaste": 19,
+    "ok": 6,
+    "thankyou": 17
+  },
+  "predictions": [
+    {
+      "confidence_max": 0.87,
+      "prediction": "hello",
+      "probabilities": [
+        0.02,
+        0.87,
+        0.03,
+        0.05333333333333334,
+        0.0033333333333333335,
+        0.023333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:1",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.97,
+      "prediction": "hello",
+      "probabilities": [
+        0.013333333333333334,
+        0.97,
+        0.006666666666666667,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:2",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.8633333333333333,
+      "prediction": "hello",
+      "probabilities": [
+        0.02666666666666667,
+        0.8633333333333333,
+        0.08,
+        0.006666666666666667,
+        0.0,
+        0.023333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:3",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9,
+      "prediction": "hello",
+      "probabilities": [
+        0.006666666666666667,
+        0.9,
+        0.05,
+        0.01,
+        0.0,
+        0.03333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:4",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9433333333333334,
+      "prediction": "hello",
+      "probabilities": [
+        0.006666666666666667,
+        0.9433333333333334,
+        0.04,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:5",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.83,
+      "prediction": "hello",
+      "probabilities": [
+        0.03333333333333333,
+        0.83,
+        0.08666666666666667,
+        0.016666666666666666,
+        0.0,
+        0.03333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:6",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.67,
+      "prediction": "hello",
+      "probabilities": [
+        0.0,
+        0.67,
+        0.19,
+        0.08666666666666667,
+        0.023333333333333334,
+        0.03
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:7",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.65,
+      "prediction": "namaste",
+      "probabilities": [
+        0.013333333333333334,
+        0.1,
+        0.08666666666666667,
+        0.65,
+        0.0,
+        0.15
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:9",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.8733333333333333,
+      "prediction": "namaste",
+      "probabilities": [
+        0.01,
+        0.10333333333333333,
+        0.0,
+        0.8733333333333333,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:10",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9466666666666667,
+      "prediction": "namaste",
+      "probabilities": [
+        0.006666666666666667,
+        0.04,
+        0.0,
+        0.9466666666666667,
+        0.0,
+        0.006666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:11",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.7266666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.06,
+        0.7266666666666667,
+        0.07666666666666666,
+        0.07,
+        0.0,
+        0.06666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:12",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9233333333333333,
+      "prediction": "ok",
+      "probabilities": [
+        0.013333333333333334,
+        0.02,
+        0.023333333333333334,
+        0.01,
+        0.9233333333333333,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:13",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.9266666666666666,
+      "prediction": "ok",
+      "probabilities": [
+        0.0033333333333333335,
+        0.02,
+        0.013333333333333334,
+        0.0,
+        0.9266666666666666,
+        0.03666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:14",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.9566666666666667,
+      "prediction": "ok",
+      "probabilities": [
+        0.0,
+        0.01,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.9566666666666667,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:15",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.9733333333333334,
+      "prediction": "ok",
+      "probabilities": [
+        0.0,
+        0.006666666666666667,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.9733333333333334,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:16",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.97,
+      "prediction": "ok",
+      "probabilities": [
+        0.0,
+        0.006666666666666667,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.97,
+        0.016666666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:17",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.9466666666666667,
+      "prediction": "ok",
+      "probabilities": [
+        0.0,
+        0.02,
+        0.016666666666666666,
+        0.006666666666666667,
+        0.9466666666666667,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:18",
+      "truth": "ok"
+    },
+    {
+      "confidence_max": 0.9666666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.9666666666666667,
+        0.006666666666666667,
+        0.023333333333333334,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:19",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.96,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.96,
+        0.023333333333333334,
+        0.013333333333333334,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:20",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.92,
+      "prediction": "hello",
+      "probabilities": [
+        0.006666666666666667,
+        0.92,
+        0.0,
+        0.06333333333333334,
+        0.0,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:21",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9866666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.01,
+        0.9866666666666667,
+        0.0033333333333333335,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:22",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.99,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.99,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:23",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.93,
+      "prediction": "hello",
+      "probabilities": [
+        0.01,
+        0.93,
+        0.02666666666666667,
+        0.01,
+        0.01,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:24",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.96,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.96,
+        0.02,
+        0.006666666666666667,
+        0.0033333333333333335,
+        0.006666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:25",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.8633333333333333,
+      "prediction": "hello",
+      "probabilities": [
+        0.04666666666666667,
+        0.8633333333333333,
+        0.01,
+        0.06666666666666667,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:26",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.7066666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.1,
+        0.7066666666666667,
+        0.05333333333333334,
+        0.06333333333333334,
+        0.0,
+        0.07666666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:27",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9666666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.9666666666666667,
+        0.023333333333333334,
+        0.0033333333333333335,
+        0.0,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:28",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9133333333333333,
+      "prediction": "hello",
+      "probabilities": [
+        0.01,
+        0.9133333333333333,
+        0.06333333333333334,
+        0.006666666666666667,
+        0.0,
+        0.006666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:29",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.97,
+      "prediction": "hello",
+      "probabilities": [
+        0.01,
+        0.97,
+        0.006666666666666667,
+        0.01,
+        0.0033333333333333335,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:30",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.92,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.92,
+        0.06666666666666667,
+        0.0033333333333333335,
+        0.0,
+        0.006666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:31",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.8633333333333333,
+      "prediction": "hello",
+      "probabilities": [
+        0.013333333333333334,
+        0.8633333333333333,
+        0.07,
+        0.016666666666666666,
+        0.0,
+        0.03666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:32",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.83,
+      "prediction": "hello",
+      "probabilities": [
+        0.03,
+        0.83,
+        0.023333333333333334,
+        0.09,
+        0.0,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:33",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.76,
+      "prediction": "hello",
+      "probabilities": [
+        0.03666666666666667,
+        0.76,
+        0.0033333333333333335,
+        0.16333333333333333,
+        0.01,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:34",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.7066666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.04666666666666667,
+        0.7066666666666667,
+        0.0,
+        0.19666666666666666,
+        0.0,
+        0.05
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:35",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9633333333333334,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.9633333333333334,
+        0.0,
+        0.023333333333333334,
+        0.0,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:36",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9566666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.0033333333333333335,
+        0.9566666666666667,
+        0.0033333333333333335,
+        0.023333333333333334,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:37",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.7,
+      "prediction": "hello",
+      "probabilities": [
+        0.04666666666666667,
+        0.7,
+        0.0033333333333333335,
+        0.2,
+        0.0,
+        0.05
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:38",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.7066666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.016666666666666666,
+        0.7066666666666667,
+        0.0033333333333333335,
+        0.24,
+        0.0033333333333333335,
+        0.03
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:39",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.89,
+      "prediction": "hello",
+      "probabilities": [
+        0.013333333333333334,
+        0.89,
+        0.006666666666666667,
+        0.06333333333333334,
+        0.0,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:40",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9,
+      "prediction": "hello",
+      "probabilities": [
+        0.016666666666666666,
+        0.9,
+        0.023333333333333334,
+        0.04666666666666667,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:41",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9833333333333333,
+      "prediction": "hello",
+      "probabilities": [
+        0.0,
+        0.9833333333333333,
+        0.013333333333333334,
+        0.0033333333333333335,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:42",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.9066666666666666,
+      "prediction": "hello",
+      "probabilities": [
+        0.006666666666666667,
+        0.9066666666666666,
+        0.08666666666666667,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:43",
+      "truth": "hello"
+    },
+    {
+      "confidence_max": 0.7,
+      "prediction": "namaste",
+      "probabilities": [
+        0.08666666666666667,
+        0.06,
+        0.023333333333333334,
+        0.7,
+        0.006666666666666667,
+        0.12333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:44",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.93,
+      "prediction": "namaste",
+      "probabilities": [
+        0.016666666666666666,
+        0.023333333333333334,
+        0.0033333333333333335,
+        0.93,
+        0.0,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:45",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9133333333333333,
+      "prediction": "namaste",
+      "probabilities": [
+        0.03,
+        0.043333333333333335,
+        0.0,
+        0.9133333333333333,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:46",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.99,
+      "prediction": "namaste",
+      "probabilities": [
+        0.0,
+        0.01,
+        0.0,
+        0.99,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:47",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.86,
+      "prediction": "namaste",
+      "probabilities": [
+        0.02,
+        0.056666666666666664,
+        0.0,
+        0.86,
+        0.01,
+        0.05333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:48",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.91,
+      "prediction": "namaste",
+      "probabilities": [
+        0.03666666666666667,
+        0.04,
+        0.0033333333333333335,
+        0.91,
+        0.0,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:49",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9833333333333333,
+      "prediction": "namaste",
+      "probabilities": [
+        0.006666666666666667,
+        0.01,
+        0.0,
+        0.9833333333333333,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:50",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.93,
+      "prediction": "namaste",
+      "probabilities": [
+        0.02,
+        0.04,
+        0.0,
+        0.93,
+        0.0,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:51",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.7766666666666666,
+      "prediction": "namaste",
+      "probabilities": [
+        0.03666666666666667,
+        0.17,
+        0.0033333333333333335,
+        0.7766666666666666,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:52",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.32,
+      "prediction": "namaste",
+      "probabilities": [
+        0.18333333333333332,
+        0.31333333333333335,
+        0.05,
+        0.32,
+        0.0,
+        0.13333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:53",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9266666666666666,
+      "prediction": "namaste",
+      "probabilities": [
+        0.023333333333333334,
+        0.023333333333333334,
+        0.0033333333333333335,
+        0.9266666666666666,
+        0.0,
+        0.023333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:54",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9133333333333333,
+      "prediction": "namaste",
+      "probabilities": [
+        0.023333333333333334,
+        0.043333333333333335,
+        0.016666666666666666,
+        0.9133333333333333,
+        0.0,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:55",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9766666666666667,
+      "prediction": "namaste",
+      "probabilities": [
+        0.006666666666666667,
+        0.013333333333333334,
+        0.0033333333333333335,
+        0.9766666666666667,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:56",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.8866666666666667,
+      "prediction": "namaste",
+      "probabilities": [
+        0.006666666666666667,
+        0.08333333333333333,
+        0.0,
+        0.8866666666666667,
+        0.0,
+        0.023333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:57",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.9433333333333334,
+      "prediction": "namaste",
+      "probabilities": [
+        0.01,
+        0.04,
+        0.0033333333333333335,
+        0.9433333333333334,
+        0.0,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:58",
+      "truth": "namaste"
+    },
+    {
+      "confidence_max": 0.65,
+      "prediction": "help",
+      "probabilities": [
+        0.02,
+        0.30333333333333334,
+        0.65,
+        0.013333333333333334,
+        0.0,
+        0.013333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:59",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.95,
+      "prediction": "help",
+      "probabilities": [
+        0.006666666666666667,
+        0.03333333333333333,
+        0.95,
+        0.0,
+        0.01,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:60",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.29,
+      "prediction": "hello",
+      "probabilities": [
+        0.15333333333333332,
+        0.29,
+        0.29,
+        0.10666666666666667,
+        0.0,
+        0.16
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:61",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.9566666666666667,
+      "prediction": "help",
+      "probabilities": [
+        0.01,
+        0.03,
+        0.9566666666666667,
+        0.0,
+        0.0033333333333333335,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:62",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.9533333333333334,
+      "prediction": "help",
+      "probabilities": [
+        0.0033333333333333335,
+        0.02666666666666667,
+        0.9533333333333334,
+        0.01,
+        0.0033333333333333335,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:63",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.95,
+      "prediction": "help",
+      "probabilities": [
+        0.013333333333333334,
+        0.02,
+        0.95,
+        0.006666666666666667,
+        0.0,
+        0.01
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:64",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.7366666666666667,
+      "prediction": "hello",
+      "probabilities": [
+        0.04666666666666667,
+        0.7366666666666667,
+        0.03666666666666667,
+        0.16333333333333333,
+        0.0,
+        0.016666666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:65",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.7233333333333334,
+      "prediction": "help",
+      "probabilities": [
+        0.13333333333333333,
+        0.10333333333333333,
+        0.7233333333333334,
+        0.01,
+        0.0033333333333333335,
+        0.02666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:66",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.8533333333333334,
+      "prediction": "help",
+      "probabilities": [
+        0.02,
+        0.09333333333333334,
+        0.8533333333333334,
+        0.0033333333333333335,
+        0.03,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:67",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.97,
+      "prediction": "help",
+      "probabilities": [
+        0.0,
+        0.023333333333333334,
+        0.97,
+        0.0033333333333333335,
+        0.0,
+        0.0033333333333333335
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:68",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.9366666666666666,
+      "prediction": "help",
+      "probabilities": [
+        0.023333333333333334,
+        0.03666666666666667,
+        0.9366666666666666,
+        0.0033333333333333335,
+        0.0,
+        0.0
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:69",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.7366666666666667,
+      "prediction": "help",
+      "probabilities": [
+        0.0,
+        0.10666666666666667,
+        0.7366666666666667,
+        0.07666666666666666,
+        0.04666666666666667,
+        0.03333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:70",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.93,
+      "prediction": "help",
+      "probabilities": [
+        0.0033333333333333335,
+        0.023333333333333334,
+        0.93,
+        0.013333333333333334,
+        0.01,
+        0.02
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:71",
+      "truth": "help"
+    },
+    {
+      "confidence_max": 0.97,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.01,
+        0.0033333333333333335,
+        0.0,
+        0.013333333333333334,
+        0.0033333333333333335,
+        0.97
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:72",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.71,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.03333333333333333,
+        0.01,
+        0.0033333333333333335,
+        0.24,
+        0.0033333333333333335,
+        0.71
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:73",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.82,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.006666666666666667,
+        0.07,
+        0.03666666666666667,
+        0.06,
+        0.006666666666666667,
+        0.82
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:74",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.6466666666666666,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.023333333333333334,
+        0.056666666666666664,
+        0.0033333333333333335,
+        0.26666666666666666,
+        0.0033333333333333335,
+        0.6466666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:75",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.9233333333333333,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.006666666666666667,
+        0.03333333333333333,
+        0.0033333333333333335,
+        0.023333333333333334,
+        0.01,
+        0.9233333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:76",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.7966666666666666,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.023333333333333334,
+        0.08,
+        0.0033333333333333335,
+        0.09333333333333334,
+        0.0033333333333333335,
+        0.7966666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:77",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8566666666666667,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.0033333333333333335,
+        0.04666666666666667,
+        0.013333333333333334,
+        0.07666666666666666,
+        0.0033333333333333335,
+        0.8566666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:78",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8966666666666666,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.02,
+        0.02666666666666667,
+        0.0033333333333333335,
+        0.04,
+        0.013333333333333334,
+        0.8966666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:79",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.87,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.87,
+        0.04666666666666667,
+        0.02,
+        0.04,
+        0.0033333333333333335,
+        0.02
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:80",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.74,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.74,
+        0.06,
+        0.006666666666666667,
+        0.14,
+        0.0,
+        0.05333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:81",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.8166666666666667,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.8166666666666667,
+        0.04,
+        0.006666666666666667,
+        0.10333333333333333,
+        0.0,
+        0.03333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:82",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.8066666666666666,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.8066666666666666,
+        0.056666666666666664,
+        0.07333333333333333,
+        0.023333333333333334,
+        0.006666666666666667,
+        0.03333333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:83",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.7533333333333333,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.7533333333333333,
+        0.07333333333333333,
+        0.06666666666666667,
+        0.08333333333333333,
+        0.006666666666666667,
+        0.016666666666666666
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:84",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.8166666666666667,
+      "prediction": "fuck off",
+      "probabilities": [
+        0.8166666666666667,
+        0.06333333333333334,
+        0.05333333333333334,
+        0.04666666666666667,
+        0.0,
+        0.02
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:85",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.39,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.3,
+        0.08,
+        0.12,
+        0.09666666666666666,
+        0.013333333333333334,
+        0.39
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:86",
+      "truth": "fuck off"
+    },
+    {
+      "confidence_max": 0.9666666666666667,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.006666666666666667,
+        0.02,
+        0.0033333333333333335,
+        0.0033333333333333335,
+        0.0,
+        0.9666666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:87",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.39,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.08,
+        0.21,
+        0.006666666666666667,
+        0.2966666666666667,
+        0.016666666666666666,
+        0.39
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:88",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8633333333333333,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.023333333333333334,
+        0.05,
+        0.023333333333333334,
+        0.04,
+        0.0,
+        0.8633333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:89",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8233333333333334,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.013333333333333334,
+        0.07,
+        0.0033333333333333335,
+        0.08666666666666667,
+        0.0033333333333333335,
+        0.8233333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:90",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8933333333333333,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.0033333333333333335,
+        0.06333333333333334,
+        0.03333333333333333,
+        0.006666666666666667,
+        0.0,
+        0.8933333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:91",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.52,
+      "prediction": "namaste",
+      "probabilities": [
+        0.18666666666666668,
+        0.14,
+        0.03,
+        0.52,
+        0.0,
+        0.12333333333333334
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:92",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.9233333333333333,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.016666666666666666,
+        0.03666666666666667,
+        0.0,
+        0.02,
+        0.0033333333333333335,
+        0.9233333333333333
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:93",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.84,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.07333333333333333,
+        0.04,
+        0.006666666666666667,
+        0.04,
+        0.0,
+        0.84
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:94",
+      "truth": "thankyou"
+    },
+    {
+      "confidence_max": 0.8766666666666667,
+      "prediction": "thankyou",
+      "probabilities": [
+        0.02666666666666667,
+        0.05333333333333334,
+        0.03333333333333333,
+        0.01,
+        0.0,
+        0.8766666666666667
+      ],
+      "sample_id": "legacy:7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215:95",
+      "truth": "thankyou"
+    }
+  ],
+  "probability_argmax_disagreements": 0,
+  "rejection_rate_at_080": 0.2553191489361702
+}

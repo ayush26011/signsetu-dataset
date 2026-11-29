@@ -1,0 +1,159 @@
+{
+  "backup": "/Users/ayushtiwari/signsetu-stage-d-backups/20261128T183451Z",
+  "created_files": [
+    "signsetu_ml/experiment.py",
+    "run_stage_d.py",
+    "report_stage_d.py",
+    "tests/test_experiment.py",
+    "experiments/stage-d-v1/configs/splits.json",
+    "experiments/stage-d-v1/configs/training.json",
+    "experiments/stage-d-v1/metrics/baseline_all_overlap_unknown.json",
+    "experiments/stage-d-v1/metrics/baseline_all_overlap_unknown_confusion.csv",
+    "experiments/stage-d-v1/metrics/baseline_test_overlap_unknown.json",
+    "experiments/stage-d-v1/metrics/baseline_test_overlap_unknown_confusion.csv",
+    "experiments/stage-d-v1/metrics/candidate_test_held_out.json",
+    "experiments/stage-d-v1/metrics/candidate_test_held_out_confusion.csv",
+    "experiments/stage-d-v1/metrics/comparison.json",
+    "experiments/stage-d-v1/metrics/validation_selection.json",
+    "experiments/stage-d-v1/models/candidate_label_encoder.pkl",
+    "experiments/stage-d-v1/models/candidate_model.pkl",
+    "experiments/stage-d-v1/models/features.json",
+    "experiments/stage-d-v1/models/manifest.json",
+    "experiments/stage-d-v1/plots/confusion_matrices.png",
+    "experiments/stage-d-v1/plots/validation_macro_f1.png",
+    "experiments/stage-d-v1/reports/STAGE_D_REPORT.md",
+    "experiments/stage-d-v1/reports/limitations.json",
+    "experiments/stage-d-v1/reports/summary.json",
+    "reports/stage-d-v1/verification.json"
+  ],
+  "dependency_versions_changed": false,
+  "experiment": {
+    "baseline_training_overlap": "unknown; scores diagnostic only",
+    "comparison": {
+      "baseline_only_correct": 2,
+      "bootstrap_replicates": 5000,
+      "bootstrap_seed": 42,
+      "candidate_minus_baseline_accuracy": -0.047619047619047616,
+      "candidate_only_correct": 1,
+      "conclusion": "INCONCLUSIVE",
+      "descriptive_exact_mcnemar_p": 1.0,
+      "descriptive_paired_bootstrap_95_interval": [
+        -0.23809523809523808,
+        0.09523809523809523
+      ],
+      "promotion_justified": false,
+      "reason": "Legacy training overlap unknown; small correlated test set, no independent users or unknown gestures. Bootstrap independence assumptions may not hold."
+    },
+    "independent_user_metrics": null,
+    "root": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset/experiments/stage-d-v1",
+    "selected_candidate": "svm_rbf_c10",
+    "split_sizes": {
+      "test": 21,
+      "train": 55,
+      "validation": 18
+    }
+  },
+  "experiment_artifact_hashes": {
+    "configs/splits.json": "06494258bb8fc297e6f474d857003eb4c369080e01c6299c3c39f23948fa0194",
+    "configs/training.json": "39352b21e81fce3e1bc3a1ecae23c60a3e9bc8435fb86e3434d0e8503732e440",
+    "metrics/baseline_all_overlap_unknown.json": "13d616872398f0416e8c407b7460c0b55d6f336945d22e6859f9db637196ae12",
+    "metrics/baseline_all_overlap_unknown_confusion.csv": "558a27f1f1456685792bd0b4cc505f45ee03d6b1c84cf67024995ab5d043ed7b",
+    "metrics/baseline_test_overlap_unknown.json": "f0d00566f1477a83fc86cb659cde68094f28a43f7984cbb6d2541467affdc5c5",
+    "metrics/baseline_test_overlap_unknown_confusion.csv": "72f47b82291a0f73d546dac9aa1b53612eb7815301ee95fa29dd58d27581fdbd",
+    "metrics/candidate_test_held_out.json": "16126c9153dcd301d0a464d5d72202b35c842b5badfcd257d79738a129cfbd99",
+    "metrics/candidate_test_held_out_confusion.csv": "9ec1c7a7c07406f3bda872d05aa4bde09f1c1a0427a20c16cb2cd8fd1b3a19fc",
+    "metrics/comparison.json": "322e84c8dbd2d36c82759d9020ef3b072fec60985e579ddc4e19161052396802",
+    "metrics/validation_selection.json": "10b30914c1db3858ba5cee9ee154e7ab685b10612acd3aefb4498a108fa013b7",
+    "models/candidate_label_encoder.pkl": "e48a83062d1e7d4799b802fe1ec149d0e1086d5c54f2a3b300609d9f7454ae70",
+    "models/candidate_model.pkl": "874d5f18d172b29b01b1747e4ecca4493663d2351cb7b1ec632df8858cd6dcdf",
+    "models/features.json": "d7ff08f278bfadb61021e6e48989adc0bd0ed8d413f770aac9db5d8ea7e1b8be",
+    "models/manifest.json": "636957ec8a9c79545e160f555e5fb48f13ba08d334038bc1921483a3ec3ccd5a",
+    "plots/confusion_matrices.png": "3082f4fde5939bc46f76b35b6cd85a71a602439a14f196fef1b4576086c36f42",
+    "plots/validation_macro_f1.png": "3c92747613b1544d64295423fe30f28e35a301cd5853f5ed808532ff294fe1cb",
+    "reports/STAGE_D_REPORT.md": "f113d6dc1a1a83c05f1753bed7f307c86165dc1504cd9dbf8d091223722b063b",
+    "reports/limitations.json": "879ffa6c828f2facec391cec07a3f9cf34c8e37770c7c7a9a37a52c6740029df",
+    "reports/summary.json": "fd1dc7d73d11371f2ede2957d3d4b377a024375c3b393bdd52b8c8723ebf5dc1"
+  },
+  "model_training_executed": true,
+  "modified_preexisting_files": [],
+  "plots": [
+    "experiments/stage-d-v1/plots/confusion_matrices.png",
+    "experiments/stage-d-v1/plots/validation_macro_f1.png"
+  ],
+  "production_api_changed": false,
+  "production_model_replaced": false,
+  "promotion_justified": false,
+  "protected_hashes": {
+    "app.py": {
+      "after": "38c6a94e2f05ceb87cae96c4073225a94b558e0cbb531ee7246e385bc0c1e864",
+      "before": "38c6a94e2f05ceb87cae96c4073225a94b558e0cbb531ee7246e385bc0c1e864"
+    },
+    "data/clean/legacy-v1/quarantine.json": {
+      "after": "5bdb242a6bcee4d4d84f4ae4cbb23a6dc4ab64c9d18c5467d6dea0914b6f8ff6",
+      "before": "5bdb242a6bcee4d4d84f4ae4cbb23a6dc4ab64c9d18c5467d6dea0914b6f8ff6"
+    },
+    "data/clean/legacy-v1/samples.csv": {
+      "after": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+      "before": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e"
+    },
+    "data/clean/legacy-v1/validation_report.json": {
+      "after": "77d1d302d7a91e8b2ada8b11ba1fa48eae2b751cb5d282352957c390bc317ab4",
+      "before": "77d1d302d7a91e8b2ada8b11ba1fa48eae2b751cb5d282352957c390bc317ab4"
+    },
+    "label_encoder.pkl": {
+      "after": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "before": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b"
+    },
+    "reports/stage-c-v1/verification.json": {
+      "after": "84d96227c9c593f064c4dec2f20a944a0c9d31fad5b3dfaeab205739c15a9445",
+      "before": "84d96227c9c593f064c4dec2f20a944a0c9d31fad5b3dfaeab205739c15a9445"
+    },
+    "sign_data.csv": {
+      "after": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "before": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215"
+    },
+    "sign_model.pkl": {
+      "after": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "before": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f"
+    }
+  },
+  "react_changed": false,
+  "readable_report": "experiments/stage-d-v1/reports/STAGE_D_REPORT.md",
+  "repositories": [
+    {
+      "all_preexisting_files_unchanged": true,
+      "git_status": "",
+      "repo": "/Users/ayushtiwari/signsetufrontend/signsetu-final"
+    },
+    {
+      "all_preexisting_files_unchanged": true,
+      "git_status": " M app.py\n M collect_data.py\n M train_sign_model.py\n?? .agent/\n?? COLLECTION_STAGE_C.md\n?? DATASET_SCHEMA.md\n?? data/clean/\n?? experiments/\n?? report_stage_d.py\n?? reports/\n?? run_stage_d.py\n?? signsetu_ml/\n?? tests/\n?? validate_collection.py\n?? validate_dataset.py\n",
+      "repo": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset"
+    },
+    {
+      "all_preexisting_files_unchanged": true,
+      "git_status": " M README.md\n M app.py\n?? .agent/\n",
+      "repo": "/Users/ayushtiwari/signsetudataset/signsetu-dataset-final"
+    }
+  ],
+  "servers_restarted": false,
+  "stage": "D only",
+  "tests": {
+    "diff_check": "passed",
+    "failures": 0,
+    "full_experiment_reproduction": "same splits, selection, predictions and metrics in temporary output",
+    "stage_b": 13,
+    "stage_c": 11,
+    "stage_d": 12,
+    "syntax": "passed",
+    "test_data_exclusion": "poisoned test features/labels did not change candidate selection or validation metrics",
+    "total_passed": 36
+  },
+  "warnings": [
+    "Least populated development class has only 2 members (<4 inner folds); train OK=1, validation OK=1, test OK=4. Warning retained, no post-test split tuning.",
+    "Candidate SVC predict() disagrees with probability argmax on 4/21 test cases.",
+    "No candidate test samples pass legacy 0.80 probability gate.",
+    "No reliable independent-user or unknown-gesture evaluation possible with available data."
+  ],
+  "webcam_collection_executed": false
+}

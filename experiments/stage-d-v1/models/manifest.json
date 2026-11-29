@@ -1,0 +1,339 @@
+{
+  "dataset_sha256": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+  "dependencies": {
+    "joblib": "1.5.3",
+    "numpy": "2.0.2",
+    "scikit-learn": "1.6.1",
+    "scipy": "1.13.1"
+  },
+  "feature_schema": {
+    "feature_count": 42,
+    "feature_order": [
+      "lm_00_x",
+      "lm_00_y",
+      "lm_01_x",
+      "lm_01_y",
+      "lm_02_x",
+      "lm_02_y",
+      "lm_03_x",
+      "lm_03_y",
+      "lm_04_x",
+      "lm_04_y",
+      "lm_05_x",
+      "lm_05_y",
+      "lm_06_x",
+      "lm_06_y",
+      "lm_07_x",
+      "lm_07_y",
+      "lm_08_x",
+      "lm_08_y",
+      "lm_09_x",
+      "lm_09_y",
+      "lm_10_x",
+      "lm_10_y",
+      "lm_11_x",
+      "lm_11_y",
+      "lm_12_x",
+      "lm_12_y",
+      "lm_13_x",
+      "lm_13_y",
+      "lm_14_x",
+      "lm_14_y",
+      "lm_15_x",
+      "lm_15_y",
+      "lm_16_x",
+      "lm_16_y",
+      "lm_17_x",
+      "lm_17_y",
+      "lm_18_x",
+      "lm_18_y",
+      "lm_19_x",
+      "lm_19_y",
+      "lm_20_x",
+      "lm_20_y"
+    ],
+    "normalization": "wrist subtraction only; stored features not normalized again",
+    "schema_version": "signsetu.landmarks.xy-wrist.v1"
+  },
+  "hashes": {
+    "candidate_label_encoder.pkl": "e48a83062d1e7d4799b802fe1ec149d0e1086d5c54f2a3b300609d9f7454ae70",
+    "candidate_model.pkl": "874d5f18d172b29b01b1747e4ecca4493663d2351cb7b1ec632df8858cd6dcdf",
+    "features.json": "d7ff08f278bfadb61021e6e48989adc0bd0ed8d413f770aac9db5d8ea7e1b8be"
+  },
+  "hyperparameters": {
+    "C": 10,
+    "break_ties": false,
+    "cache_size": 200,
+    "class_weight": null,
+    "coef0": 0.0,
+    "decision_function_shape": "ovr",
+    "degree": 3,
+    "gamma": "scale",
+    "kernel": "rbf",
+    "max_iter": -1,
+    "probability": true,
+    "random_state": 42,
+    "shrinking": true,
+    "tol": 0.001,
+    "verbose": false
+  },
+  "labels": [
+    "fuck off",
+    "hello",
+    "help",
+    "namaste",
+    "ok",
+    "thankyou"
+  ],
+  "model_version": "stage-d-v1",
+  "promotion_status": "NOT_PROMOTED",
+  "python": "3.9.6",
+  "selected_candidate": "svm_rbf_c10",
+  "split_sha256": "06494258bb8fc297e6f474d857003eb4c369080e01c6299c3c39f23948fa0194",
+  "test_metrics": {
+    "accepted_accuracy_at_080": null,
+    "accuracy": 0.8571428571428571,
+    "confidence_quantiles": [
+      0.2522276223849098,
+      0.34891820877426444,
+      0.5265087719285666,
+      0.6531876973103414,
+      0.7174041839660198
+    ],
+    "confusion_matrix": [
+      [
+        2,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        5,
+        1,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        2,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        4,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        2
+      ]
+    ],
+    "diagnostic_threshold": 0.8,
+    "labels": [
+      "fuck off",
+      "hello",
+      "help",
+      "namaste",
+      "ok",
+      "thankyou"
+    ],
+    "macro_f1": 0.8821733821733821,
+    "macro_precision": 0.875,
+    "macro_recall": 0.8968253968253969,
+    "n": 21,
+    "per_class": {
+      "fuck off": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2.0
+      },
+      "hello": {
+        "f1-score": 0.7692307692307693,
+        "precision": 0.8333333333333334,
+        "recall": 0.7142857142857143,
+        "support": 7.0
+      },
+      "help": {
+        "f1-score": 0.6666666666666666,
+        "precision": 0.6666666666666666,
+        "recall": 0.6666666666666666,
+        "support": 3.0
+      },
+      "namaste": {
+        "f1-score": 0.8571428571428571,
+        "precision": 0.75,
+        "recall": 1.0,
+        "support": 3.0
+      },
+      "ok": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 4.0
+      },
+      "thankyou": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 2.0
+      }
+    },
+    "prediction_distribution": {
+      "fuck off": 2,
+      "hello": 6,
+      "help": 3,
+      "namaste": 4,
+      "ok": 4,
+      "thankyou": 2
+    },
+    "probability_argmax_disagreements": 4,
+    "rejection_rate_at_080": 1.0
+  },
+  "trained_at_utc": "2026-11-28T18:37:27.604076+00:00",
+  "training_config_sha256": "39352b21e81fce3e1bc3a1ecae23c60a3e9bc8435fb86e3434d0e8503732e440",
+  "validation_metrics": {
+    "accepted_accuracy_at_080": 1.0,
+    "accuracy": 0.8333333333333334,
+    "confidence_quantiles": [
+      0.31045983995796966,
+      0.5351347745083855,
+      0.6002990816660162,
+      0.6687172870596764,
+      0.8219100206844062
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        4,
+        0,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        3,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        1,
+        0,
+        3
+      ]
+    ],
+    "diagnostic_threshold": 0.8,
+    "labels": [
+      "fuck off",
+      "hello",
+      "help",
+      "namaste",
+      "ok",
+      "thankyou"
+    ],
+    "macro_f1": 0.8873015873015873,
+    "macro_precision": 0.9,
+    "macro_recall": 0.8833333333333333,
+    "n": 18,
+    "per_class": {
+      "fuck off": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 1.0
+      },
+      "hello": {
+        "f1-score": 0.8,
+        "precision": 0.8,
+        "recall": 0.8,
+        "support": 5.0
+      },
+      "help": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 3.0
+      },
+      "namaste": {
+        "f1-score": 0.6666666666666666,
+        "precision": 0.6,
+        "recall": 0.75,
+        "support": 4.0
+      },
+      "ok": {
+        "f1-score": 1.0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "support": 1.0
+      },
+      "thankyou": {
+        "f1-score": 0.8571428571428571,
+        "precision": 1.0,
+        "recall": 0.75,
+        "support": 4.0
+      }
+    },
+    "prediction_distribution": {
+      "fuck off": 1,
+      "hello": 5,
+      "help": 3,
+      "namaste": 5,
+      "ok": 1,
+      "thankyou": 3
+    },
+    "probability_argmax_disagreements": 3,
+    "rejection_rate_at_080": 0.8888888888888888
+  }
+}

@@ -21,8 +21,8 @@ class StabilityConfig:
     cooldown_seconds: float = 0.35
     neutral_seconds: float = 0.25
     neutral_frames: int = 2
-    max_gap_seconds: float = 0.75
-    history_seconds: float = 0.75
+    max_gap_seconds: float = 1.75
+    history_seconds: float = 1.75
 
     def __post_init__(self):
         for key in ('window_size', 'min_votes', 'min_consecutive', 'neutral_frames'):

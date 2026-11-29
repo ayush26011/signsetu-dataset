@@ -1,0 +1,63 @@
+{
+  "stage": "I.3",
+  "timestamp": "2026-11-29T11:53:00+05:30",
+  "status": "Safe local commits executed successfully on both repositories; push withheld awaiting approval",
+  "repositories": {
+    "frontend": {
+      "path": "/Users/ayushtiwari/signsetufrontend/signsetu-final",
+      "branch": "integration/stage-i1-prep",
+      "commit_hash": "73c67778d5ad72c189b74eb8acfa4e610d4da30a",
+      "short_hash": "73c6777",
+      "commit_message": "feat(frontend): integrate live webcam detection, speech, and deployment configuration",
+      "files_changed_count": 74,
+      "insertions": 11199,
+      "deletions": 96,
+      "working_tree_status": "clean",
+      "baseline_branch": "main",
+      "baseline_head": "64eb250135d3b68d236671098142986e9e5da341",
+      "baseline_unchanged": true
+    },
+    "ml_backend": {
+      "path": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset",
+      "branch": "integration/stage-i1-prep",
+      "commit_hash": "f52cfade717f3ea76d13922956823a4adc82f691",
+      "short_hash": "f52cfad",
+      "commit_message": "feat(ml): integrate dataset pipeline, modular inference, team collection, and production backend",
+      "files_changed_count": 85,
+      "insertions": 17642,
+      "deletions": 285,
+      "working_tree_status": "M .gitignore, ?? .agent/",
+      "baseline_branch": "master",
+      "baseline_head": "ceee8e9336b8b7a9e7951b46c0fd527c0fe9116c",
+      "baseline_unchanged": true,
+      "gitignore_resolution": "Excluded from commit f52cfad due to pre-existing unresolved merge conflict markers from upstream commit ceee8e9; tracked separately as blocker."
+    }
+  },
+  "production_hashes": {
+    "sign_model.pkl": {
+      "sha256": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+      "status": "VERIFIED_UNCHANGED"
+    },
+    "label_encoder.pkl": {
+      "sha256": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+      "status": "VERIFIED_UNCHANGED"
+    },
+    "sign_data.csv": {
+      "sha256": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+      "status": "VERIFIED_UNCHANGED"
+    },
+    "data/clean/legacy-v1/samples.csv": {
+      "sha256": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e",
+      "status": "VERIFIED_UNCHANGED"
+    }
+  },
+  "test_evidence": {
+    "backend_python_unittests": "119 passed, 0 failed, 0 skipped",
+    "frontend_node_unittests": "29 passed, 0 failed, 0 cancelled",
+    "frontend_vite_build": "built in 2.98s, zero bundling errors"
+  },
+  "unresolved_blockers": [
+    ".gitignore in signsetu_dataset contains pre-existing merge conflict markers (lines 1-15) from upstream commit ceee8e9. Excluded from commit to avoid committing raw conflict markers; requires user decision on upstream conflict resolution.",
+    ".agent/ directory contains developer IDE tools and remains untracked as designed."
+  ]
+}

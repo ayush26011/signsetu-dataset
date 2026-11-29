@@ -1,0 +1,50 @@
+{
+  "stage": "I.4",
+  "timestamp": "2026-11-29T11:58:00+05:30",
+  "status": "Controlled push executed successfully for both integration branches; zero baseline or remote history modified",
+  "repositories": {
+    "frontend": {
+      "path": "/Users/ayushtiwari/signsetufrontend/signsetu-final",
+      "remote_url": "https://github.com/ayush26011/signsetu-final.git",
+      "branch_pushed": "integration/stage-i1-prep",
+      "expected_commit": "73c67778d5ad72c189b74eb8acfa4e610d4da30a",
+      "remote_commit": "73c67778d5ad72c189b74eb8acfa4e610d4da30a",
+      "local_remote_in_sync": true,
+      "pull_request_url": "https://github.com/ayush26011/signsetu-final/pull/new/integration/stage-i1-prep",
+      "baseline_branch": "main",
+      "baseline_head": "64eb250135d3b68d236671098142986e9e5da341",
+      "baseline_unchanged": true
+    },
+    "ml_backend": {
+      "path": "/Users/ayushtiwari/signsetu_dataset/signsetu-dataset",
+      "remote_url": "https://github.com/ayush26011/signsetu-dataset.git",
+      "branch_pushed": "integration/stage-i1-prep",
+      "expected_commit": "f52cfade717f3ea76d13922956823a4adc82f691",
+      "remote_commit": "f52cfade717f3ea76d13922956823a4adc82f691",
+      "local_remote_in_sync": true,
+      "pull_request_url": "https://github.com/ayush26011/signsetu-dataset/pull/new/integration/stage-i1-prep",
+      "baseline_branch": "master",
+      "baseline_head": "ceee8e9336b8b7a9e7951b46c0fd527c0fe9116c",
+      "baseline_unchanged": true,
+      "uncommitted_working_tree_items": [
+        ".gitignore (unresolved pre-existing conflict markers preserved locally)",
+        ".agent/ (local IDE workflows preserved locally)"
+      ]
+    }
+  },
+  "production_hashes_verified_post_push": {
+    "sign_model.pkl": "3c4a52990ae8e981da5a1ddddacad32f76ae9b9b16d1c3347a9257121007874f",
+    "label_encoder.pkl": "e91cadad148ff2a9ded41e2586c2fadebdf90db6d53836a2261cfb2cc1257e9b",
+    "sign_data.csv": "7831d10cde966422e1fe3032885f0697b779a3b9bed5f730addde324051e3215",
+    "data/clean/legacy-v1/samples.csv": "f5e55f85375b8a1c1951eeb150678affa45665f52adc734be913b8075d580c3e"
+  },
+  "safety_rules_honored": {
+    "no_push_to_main_or_master": true,
+    "no_force_push": true,
+    "no_git_add_all": true,
+    "no_unintended_model_pickles_pushed": true,
+    "no_secrets_or_private_keys_pushed": true,
+    "no_merge_executed": true,
+    "no_pull_request_created_automatically": true
+  }
+}
